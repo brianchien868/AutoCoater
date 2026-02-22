@@ -1,0 +1,62 @@
+name: Claude Code
+
+on:
+  issue_comment:
+    types: [created]
+  pull_request_review_comment:
+    types: [created]
+  issues:
+    types: [opened, assigned]
+  pull_request_review:
+    types: [submitted]
+
+jobs:
+  claude:
+    if: |
+      (github.event_name == 'issue_comment' && contains(github.event.comment.body, '@claude')) ||
+      (github.event_name == 'pull_request_review_comment' && contains(github.event.comment.body, '@claude')) ||
+      (github.event_name == 'pull_request_review' && contains(github.event.review.body, '@claude')) ||
+      (github.event_name == 'issues' && contains(github.event.issue.body, '@claude'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      id-token: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Project Setup
+        run: |
+          # 安裝 .NET SDK (for building the WPF project reference)
+          # 注意: 完整建置需要 Windows runner，這裡僅供 Claude 讀取程式碼
+          echo "Project setup complete - code analysis mode"
+
+      - name: Run Claude
+        uses: anthropics/claude-code-action@beta
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          custom_instructions: |
+            This is an AutoCoater (LP-1300EBA) WPF desktop application for automated thin-film deposition monitoring.
+            Built with C# / .NET Framework 4.8, targeting x86 (32-bit) due to hardware driver DLL constraints.
+
+            Project structure:
+            - AutoCoater/Auto/ - Main WPF application (entry point: App.xaml)
+            - CoaterLib/ - Coating hardware library
+            - XtalLib/ - Quartz crystal oscillator library
+            - PLCLib/ - PLC control library
+            - IonSrcLib/ - Ion source library
+            - Bin/ - Release output directory
+
+            Key conventions:
+            - UI language: Traditional Chinese (zh_TW) with English (en_US) translation
+            - Naming: PascalCase for public, camelCase with type prefix for private (iCount, dFrequency)
+            - Thread safety: All device access must use lock pattern from Device.cs
+            - Timer system: TimerManager with 250ms polling interval
+            - Window management: Singleton pattern via static WindowMap dictionary
+
+            The CLAUDE.md file in the repo root contains comprehensive project documentation.
+            Always respond in Traditional Chinese (繁體中文).

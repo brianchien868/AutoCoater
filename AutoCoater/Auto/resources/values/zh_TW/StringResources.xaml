@@ -1,0 +1,742 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib"
+                    >
+
+    <!--
+    <system:String x:Key="buttonText">Button Text</system:String>
+    <x:ArrayExtension x:Key="stringList" Type="system:String">
+        <system:String>item1</system:String>
+        <system:String>item2</system:String>
+    </x:ArrayExtension>
+    -->
+    <!-- Menu -->
+    <system:String x:Key="menu_file">檔案</system:String>
+    <system:String x:Key="menu_file_open">開啟製程檔</system:String>
+    <system:String x:Key="menu_file_log">開啟記錄圖表</system:String>
+    <system:String x:Key="menu_file_port">通訊埠設定</system:String>
+    <system:String x:Key="menu_file_exit">結束程式</system:String>
+    <system:String x:Key="menu_file_password">密碼設定</system:String>
+    <system:String x:Key="menu_deposit">鍍膜</system:String>
+    <system:String x:Key="menu_deposit_start">開始鍍膜</system:String>
+    <system:String x:Key="menu_deposit_restart">補層鍍膜</system:String>
+    <system:String x:Key="menu_deposit_skip">下一層</system:String>
+    <system:String x:Key="menu_deposit_stop">停止鍍膜</system:String>
+    <system:String x:Key="menu_edit">編輯</system:String>
+    <system:String x:Key="menu_edit_config">基本設定</system:String>
+    <system:String x:Key="menu_edit_process">製程</system:String>
+    <system:String x:Key="menu_edit_egun">電子槍</system:String>
+    <system:String x:Key="menu_edit_xtc3">XTC3</system:String>
+    <system:String x:Key="menu_edit_ionsrc">離子源</system:String>
+    <system:String x:Key="menu_edit_material">膜材</system:String>
+    <system:String x:Key="menu_test">測試</system:String>
+    <system:String x:Key="menu_test_plc">PLC</system:String>
+    <system:String x:Key="menu_test_xtal">石英膜厚計</system:String>
+    <system:String x:Key="menu_test_ionsrc">離子源</system:String>
+    <system:String x:Key="menu_test_pumping_curve">排氣紀錄</system:String>
+    <system:String x:Key="menu_language">語言</system:String>
+    <system:String x:Key="menu_language_en_us">英文</system:String>
+    <system:String x:Key="menu_language_zh_tw">中文</system:String>
+    <system:String x:Key="menu_sweep">掃描</system:String>
+    <system:String x:Key="menu_sweep_calibration">校正</system:String>
+    <system:String x:Key="menu_sweep_keypad">控制板</system:String>
+    <!-- Window Title -->
+    <system:String x:Key="title_alarm_dialog">警報</system:String>
+    <system:String x:Key="title_check_pump_time">條件檢查</system:String>
+    <system:String x:Key="title_check_vacuum">真空檢查</system:String>
+    <system:String x:Key="title_check_xtal_life">石英壽命</system:String>
+    <system:String x:Key="title_comport_setting">通訊埠設定</system:String>
+    <system:String x:Key="title_config_editor">設定編輯</system:String>
+    <system:String x:Key="title_deposit_restart">補鍍</system:String>
+    <system:String x:Key="title_egun_editor">電子槍編輯</system:String>
+    <system:String x:Key="title_egun_power">電子槍功率</system:String>
+    <system:String x:Key="title_finish_dialog">鍍膜結束</system:String>
+    <system:String x:Key="title_give_up_dialog">鍍膜中止</system:String>
+    <system:String x:Key="title_ionsrc_config">離子源調整</system:String>
+    <system:String x:Key="title_ionsrc_delay">離子源延遲</system:String>
+    <system:String x:Key="title_ionsrc_editor">離子源編輯</system:String>
+    <system:String x:Key="title_xtc3_editor">XTC3編輯</system:String>
+    <system:String x:Key="title_ionsrc_test">離子源測試</system:String>
+    <system:String x:Key="title_log_graph">記錄圖表</system:String>
+    <system:String x:Key="title_log_text">記錄檔案</system:String>
+    <system:String x:Key="title_main_window">自動鍍膜程式</system:String>
+    <system:String x:Key="title_material_editor">膜材編輯</system:String>
+    <system:String x:Key="title_password_dialog">輸入密碼</system:String>
+    <system:String x:Key="title_password_editor">設定密碼</system:String>
+    <system:String x:Key="title_plc_test">PLC 測試</system:String>
+    <system:String x:Key="title_process_editor">製程編輯</system:String>
+    <system:String x:Key="title_vent_config">洩氣設定</system:String>
+    <system:String x:Key="title_xtal_test">膜厚計測試</system:String>
+    <system:String x:Key="title_keypad">掃描控制板</system:String>
+    <system:String x:Key="title_sweep_calibration">掃描校正</system:String>
+    <system:String x:Key="title_sweep_editor">掃描編輯</system:String>
+    <!-- Tool Bar -->
+    <system:String x:Key="toolbar_open_new">開新檔案</system:String>
+    <system:String x:Key="toolbar_open_exist">開啟舊檔</system:String>
+    <system:String x:Key="toolbar_save">儲存檔案</system:String>
+    <system:String x:Key="toolbar_save_as">另存新檔</system:String>
+    <system:String x:Key="toolbar_import_tfc">TFC 匯入</system:String>
+    <system:String x:Key="toolbar_tooling">比例</system:String>
+    <system:String x:Key="toolbar_insert">新增</system:String>
+    <system:String x:Key="toolbar_delete">刪除</system:String>
+    <system:String x:Key="toolbar_move_up">上移</system:String>
+    <system:String x:Key="toolbar_move_down">下移</system:String>
+    <system:String x:Key="toolbar_previous_page">上一頁</system:String>
+    <system:String x:Key="toolbar_next_page">下一頁</system:String>
+    <system:String x:Key="toolbar_copy_row">複製</system:String>
+    <system:String x:Key="toolbar_paste_row">貼上</system:String>
+    <!-- Data Plot -->
+    <system:String x:Key="plot_title_main1">膜層資訊</system:String>
+    <system:String x:Key="plot_title_main2">環境資訊</system:String>
+    <system:String x:Key="plot_title_thick">膜厚</system:String>
+    <system:String x:Key="plot_title_rate">速率</system:String>
+    <system:String x:Key="plot_title_power">功率</system:String>
+    <system:String x:Key="plot_title_gas">氧流量</system:String>
+    <system:String x:Key="plot_title_vacuum">真空度</system:String>
+    <system:String x:Key="plot_title_temp">溫度</system:String>
+    <system:String x:Key="plot_title_egun_power">電子槍功率</system:String>
+    <system:String x:Key="plot_title_plc">PLC 測試</system:String>
+    <system:String x:Key="plot_title_xtal">Xtal 測試</system:String>
+    <system:String x:Key="plot_title_ionsrc">IonSrc 測試</system:String>
+    <system:String x:Key="plot_xaxis_time">時間</system:String>
+    <system:String x:Key="plot_yaxis_deposit_thick">膜厚</system:String>
+    <system:String x:Key="plot_yaxis_deposit_rate">速率</system:String>
+    <system:String x:Key="plot_yaxis_egun_power">功率</system:String>
+    <system:String x:Key="plot_yaxis_chamber_gas_flow">氧流量</system:String>
+    <system:String x:Key="plot_yaxis_chamber_vacuum">真空度</system:String>
+    <system:String x:Key="plot_yaxis_chamber_temp">溫度</system:String>
+    <system:String x:Key="plot_yaxis_gas1_flow">Ar 流量</system:String>
+    <system:String x:Key="plot_yaxis_gas2_flow">O2 流量</system:String>
+    <system:String x:Key="plot_subset_deposit_thick">膜厚</system:String>
+    <system:String x:Key="plot_subset_deposit_rate">速率</system:String>
+    <system:String x:Key="plot_subset_egun_power">功率</system:String>
+    <system:String x:Key="plot_subset_chamber_gas_flow">氧流量</system:String>
+    <system:String x:Key="plot_subset_chamber_vacuum">真空度</system:String>
+    <system:String x:Key="plot_subset_chamber_temp">溫度</system:String>
+    <system:String x:Key="plot_subset_gas1_flow">Ar 流量</system:String>
+    <system:String x:Key="plot_subset_gas2_flow">O2 流量</system:String>
+    <!-- Button_Editor -->
+    <system:String x:Key="button_open_new">開新檔案</system:String>
+    <system:String x:Key="button_open_exist">開啟舊檔</system:String>
+    <system:String x:Key="button_save">儲存檔案</system:String>
+    <system:String x:Key="button_save_as">另存新檔</system:String>
+    <system:String x:Key="button_insert">新增</system:String>
+    <system:String x:Key="button_delete">刪除</system:String>
+    <system:String x:Key="button_move_up">上移</system:String>
+    <system:String x:Key="button_move_down">下移</system:String>
+    <system:String x:Key="button_previous_page">上一頁</system:String>
+    <system:String x:Key="button_next_page">下一頁</system:String>
+    <system:String x:Key="button_add">新增</system:String>
+    <system:String x:Key="button_modify">修改</system:String>
+    <!-- Button_Log_Viewer -->
+    <system:String x:Key="button_open_file">開啟檔案</system:String>
+    <system:String x:Key="button_prev_layer">上一層</system:String>
+    <system:String x:Key="button_next_layer">下一層</system:String>
+    <!-- Button_Main -->
+    <system:String x:Key="button_increase_power">增加功率</system:String>
+    <system:String x:Key="button_decrease_power">減少功率</system:String>
+    <system:String x:Key="button_increase_o2">增加氧流量</system:String>
+    <system:String x:Key="button_decrease_o2">減少氧流量</system:String>
+    <system:String x:Key="button_skip">略過</system:String>
+    <system:String x:Key="button_give_up">放棄</system:String>
+    <system:String x:Key="button_auto">自動</system:String>
+    <system:String x:Key="button_manual">手動</system:String>
+    <!-- Button_Dialog -->
+    <system:String x:Key="button_ok">確定</system:String>
+    <system:String x:Key="button_cancel">取消</system:String>
+    <system:String x:Key="button_confirm_start">確認開始</system:String>
+    <!-- ProcessFileConfirmDialog -->
+    <system:String x:Key="title_confirm_process_file">確認製程檔</system:String>
+    <system:String x:Key="label_confirm_process_file">目前載入的製程檔：</system:String>
+    <system:String x:Key="label_confirm_process_file_again">請再次確認製程檔：</system:String>
+    <system:String x:Key="label_confirm_checkbox">我確認以上製程檔正確</system:String>
+    <system:String x:Key="button_pause">暫停</system:String>
+    <system:String x:Key="button_resume">繼續</system:String>
+    <!-- Button_Test -->
+    <system:String x:Key="button_connect">連線</system:String>
+    <system:String x:Key="button_disconnect">中斷</system:String>
+    <system:String x:Key="button_start">啟動</system:String>
+    <system:String x:Key="button_stop">停止</system:String>
+    <system:String x:Key="button_reset">重設</system:String>
+    <system:String x:Key="button_send">傳送</system:String>
+    <system:String x:Key="button_status_start">讀取</system:String>
+    <system:String x:Key="button_status_stop">停止</system:String>
+    <system:String x:Key="button_chamber_gas_on">氧氣 開</system:String>
+    <system:String x:Key="button_chamber_gas_off">氧氣 關</system:String>
+    <system:String x:Key="button_set_chamber_gas">設定氧流量</system:String>
+    <system:String x:Key="button_ionsrc_gas_on">離子源 開</system:String>
+    <system:String x:Key="button_ionsrc_gas_off">離子源 關</system:String>
+    <system:String x:Key="button_left_masker_on">左修正板 開</system:String>
+    <system:String x:Key="button_left_masker_off">左修正板 關</system:String>
+    <system:String x:Key="button_right_masker_on">右修正板 開</system:String>
+    <system:String x:Key="button_right_masker_off">右修正板 關</system:String>
+    <system:String x:Key="button_shutter1_on">遮板1 開</system:String>
+    <system:String x:Key="button_shutter1_off">遮板1 關</system:String>
+    <system:String x:Key="button_shutter2_on">遮板2 開</system:String>
+    <system:String x:Key="button_shutter2_off">遮板2 關</system:String>
+    <system:String x:Key="button_shutter3_on">遮板3 開</system:String>
+    <system:String x:Key="button_shutter3_off">遮板3 關</system:String>
+    <system:String x:Key="button_egun_power_on">開啟電子槍</system:String>
+    <system:String x:Key="button_egun_power_off">關閉電子槍</system:String>
+    <system:String x:Key="button_acc_on">ACC On</system:String>
+    <system:String x:Key="button_fil_on">FIL On</system:String>
+    <system:String x:Key="button_off">OFF</system:String>
+    <system:String x:Key="button_sweep">掃描</system:String>
+    <system:String x:Key="button_crucible">坩鍋</system:String>
+    <system:String x:Key="button_zero_power">功率歸零</system:String>
+    <system:String x:Key="button_set_power">設定功率</system:String>
+    <system:String x:Key="button_boat_s1_on">電極1 開</system:String>
+    <system:String x:Key="button_boat_s1_off">電極1 關</system:String>
+    <system:String x:Key="button_boat_s2_on">電極2 開</system:String>
+    <system:String x:Key="button_boat_s2_off">電極2 關</system:String>
+    <system:String x:Key="button_boat_s3_on">電極3 開</system:String>
+    <system:String x:Key="button_boat_s3_off">電極3 關</system:String>
+    <system:String x:Key="button_boat_s4_on">電極4 開</system:String>
+    <system:String x:Key="button_boat_s4_off">電極4 關</system:String>
+    <system:String x:Key="button_crystal_switch">振盪片切換</system:String>
+    <system:String x:Key="button_set_bias">設定IAD2.0</system:String>
+    <system:String x:Key="button_bias_zero">IAD2.0歸零</system:String>
+    <system:String x:Key="button_bias_on">IAD2.0開</system:String>
+    <system:String x:Key="button_bias_off">IAD2.0關</system:String>
+    <system:String x:Key="button_alarm_off">警報復歸</system:String>
+    <!-- Button_Test_Xtal -->
+    <system:String x:Key="button_thickness_setpoint">設定膜厚</system:String>
+    <system:String x:Key="button_current_thickness">現在膜厚</system:String>
+    <system:String x:Key="button_rate">速率</system:String>
+    <system:String x:Key="button_life">壽命</system:String>
+    <system:String x:Key="button_tooling">比例</system:String>
+    <system:String x:Key="button_density">密度</system:String>
+    <system:String x:Key="button_zratio">Z-Ratio</system:String>
+    <system:String x:Key="button_frequency">頻率</system:String>
+    <system:String x:Key="button_remote_start">START</system:String>
+    <system:String x:Key="button_remote_stop">STOP</system:String>
+    <system:String x:Key="button_remote_reset">RESET</system:String>
+    <system:String x:Key="button_remote_zero_thickness">ZERO</system:String>
+    <!-- Button_Test_IonSrc -->
+    <system:String x:Key="button_set_master_channel">Master</system:String>
+    <system:String x:Key="button_set_program">Program</system:String>
+    <system:String x:Key="button_gas1">Gas 1</system:String>
+    <system:String x:Key="button_gas2">Gas 2</system:String>
+    <system:String x:Key="button_gas3">Gas 3</system:String>
+    <system:String x:Key="button_gas4">Gas 4</system:String>
+    <system:String x:Key="button_beam_on">Beam On</system:String>
+    <system:String x:Key="button_beam_off">Beam Off</system:String>
+    <system:String x:Key="button_anode_voltage">陽極電壓</system:String>
+    <system:String x:Key="button_anode_current">陽極電流</system:String>
+    <system:String x:Key="button_discharge_voltage">Dis 電壓</system:String>
+    <system:String x:Key="button_discharge_current">Dis 電流</system:String>
+    <system:String x:Key="button_emission_current">Emi 電流</system:String>
+    <system:String x:Key="button_neutralizer_current">中和電流</system:String>
+    <!-- Label_Main -->
+    <system:String x:Key="label_layer_info">膜層：</system:String>
+    <system:String x:Key="label_method">方法：</system:String>
+    <system:String x:Key="label_material">膜材：</system:String>
+    <system:String x:Key="label_crucible_position">坩鍋：</system:String>
+    <system:String x:Key="label_deposit_source">蒸鍍源：</system:String>
+    <system:String x:Key="label_egun_sweep">掃描：</system:String>
+    <system:String x:Key="label_xtal_life">石英壽命：</system:String>
+    <system:String x:Key="label_crystal_number">振盪片：</system:String>
+    <system:String x:Key="label_layer_deposit_time">層時間：</system:String>
+    <system:String x:Key="label_total_deposit_time">總時間：</system:String>
+    <system:String x:Key="label_thickness_sp">設定膜厚：</system:String>
+    <system:String x:Key="label_thickness_pv">現在膜厚：</system:String>
+    <system:String x:Key="label_rate_sp">設定速率：</system:String>
+    <system:String x:Key="label_rate_pv">現在速率：</system:String>
+    <system:String x:Key="label_power_sp">設定功率：</system:String>
+    <system:String x:Key="label_power_pv">現在功率：</system:String>
+    <system:String x:Key="label_gas_flow_sp">設定氧流量：</system:String>
+    <system:String x:Key="label_gas_flow_pv">現在氧流量：</system:String>
+    <system:String x:Key="label_vacuum_sp">設定真空：</system:String>
+    <system:String x:Key="label_vacuum_pv">現在真空：</system:String>
+    <system:String x:Key="label_layer_change_mode">換層模式：</system:String>
+    <system:String x:Key="label_rate_control">速率控制：</system:String>
+    <!-- Label_ComPort_Config -->
+    <system:String x:Key="label_plc">PLC:</system:String>
+    <system:String x:Key="label_xtal">石英膜厚計：</system:String>
+    <system:String x:Key="label_ionsrc">離子源：</system:String>
+    <system:String x:Key="label_port_name">Port Name</system:String>
+    <system:String x:Key="label_baud_rate">Baud Rate</system:String>
+    <!-- Label_Config_Editor -->
+    <system:String x:Key="label_config_group_parameters1">參數 1</system:String>
+    <system:String x:Key="label_config_group_parameters2">參數 2</system:String>
+    <system:String x:Key="label_config_group_condition">條件參數</system:String>
+    <system:String x:Key="label_config_group_increment">調節增量</system:String>
+    <system:String x:Key="label_config_group_factor">調節因素</system:String>
+    <system:String x:Key="label_config_group_power_limit">功率限制</system:String>
+    <system:String x:Key="label_config_start_vacuum">起始真空</system:String>
+    <system:String x:Key="label_config_pump_time">排氣時間</system:String>
+    <system:String x:Key="label_config_xtal_life">石英壽命</system:String>
+    <system:String x:Key="label_config_stable_time">真空穩定時間</system:String>
+    <system:String x:Key="label_config_polycold_temp">冷凍機溫度</system:String>
+    <system:String x:Key="label_config_rotate_speed">迴轉轉速</system:String>
+    <system:String x:Key="label_config_ionsrc_shutter_delay">離子源遮板延遲</system:String>
+    <system:String x:Key="label_config_rate_control_delay">速率控制延遲時間</system:String>
+    <system:String x:Key="label_config_predeposit_thickness_max">鍍前膜厚檢查上限</system:String>
+    <system:String x:Key="label_config_predeposit_thickness_min">鍍前膜厚檢查下限</system:String>
+    <system:String x:Key="label_config_optical_monitor">光學監控</system:String>
+    <system:String x:Key="label_config_xtal_monitor">石英監控</system:String>
+    <system:String x:Key="label_config_vent_mode">排氣模式</system:String>
+    <system:String x:Key="label_config_speed_check">速率檢查</system:String>
+    <system:String x:Key="label_config_vacuum_unit">真空單位</system:String>
+    <system:String x:Key="label_config_gas_increment">氧氣增量</system:String>
+    <system:String x:Key="label_config_vacuum_increment">真空增量</system:String>
+    <system:String x:Key="label_config_power_increment">功率增量</system:String>
+    <system:String x:Key="label_config_gas_factor">氧氣因素</system:String>
+    <system:String x:Key="label_config_egun_high_factor">電子槍高折射因素</system:String>
+    <system:String x:Key="label_config_egun_low_factor">電子槍低折射因素</system:String>
+    <system:String x:Key="label_config_boat_high_factor">電極高折射因素</system:String>
+    <system:String x:Key="label_config_boat_low_factor">電極低折射因素</system:String>
+    <system:String x:Key="label_config_egun_high_max">電子槍高折射上限</system:String>
+    <system:String x:Key="label_config_egun_high_min">電子槍高折射下限</system:String>
+    <system:String x:Key="label_config_egun_low_max">電子槍低折射上限</system:String>
+    <system:String x:Key="label_config_egun_low_min">電子槍低折射下限</system:String>
+    <system:String x:Key="label_config_boat_high_max">電極高折射上限</system:String>
+    <system:String x:Key="label_config_boat_high_min">電極高折射下限</system:String>
+    <system:String x:Key="label_config_boat_low_max">電極低折射上限</system:String>
+    <system:String x:Key="label_config_boat_low_min">電極低折射下限</system:String>
+    <system:String x:Key="label_config_group_rate_factor">鍍率PID控制</system:String>
+    <system:String x:Key="label_pid_control_enable">啟用鍍率PID</system:String>
+    <system:String x:Key="label_config_rate_kp">比例（P）</system:String>
+    <system:String x:Key="label_config_rate_ki">積分（I）</system:String>
+    <system:String x:Key="label_config_rate_kd">微分（D）</system:String>
+    <system:String x:Key="label_config_conn_check">PLC連線檢查</system:String>
+    <system:String x:Key="label_config_set_conn_checktime">檢查頻率(sec)</system:String>
+    <!-- Label_Editor_Common -->
+    <system:String x:Key="label_editor_file_name">檔案名稱：</system:String>
+    <system:String x:Key="label_editor_total_rows">資料總數：</system:String>
+    <system:String x:Key="label_editor_total_ratio">總比率：</system:String>
+    <system:String x:Key="label_editor_ionsrc_delay">離子源延遲：</system:String>
+    <system:String x:Key="label_editor_chamber_temp">溫度：</system:String>
+    <system:String x:Key="label_editor_material_name">膜材名稱：</system:String>
+    <system:String x:Key="label_editor_data_source">資料來源：</system:String>
+    <system:String x:Key="label_editor_process_file">製程檔案：</system:String>
+    <system:String x:Key="label_editor_total_layers">膜層總數：</system:String>
+    <system:String x:Key="label_editor_from">From:</system:String>
+    <system:String x:Key="label_editor_to">To:</system:String>
+    <system:String x:Key="label_editor_tooling">比例：</system:String>
+    <system:String x:Key="label_editor_material">材料：</system:String>
+    <!-- Label_Process_Editor -->
+    <system:String x:Key="label_process_layer_number">膜層</system:String>
+    <system:String x:Key="label_process_material">膜材</system:String>
+    <system:String x:Key="label_process_thickness">膜厚</system:String>
+    <system:String x:Key="label_process_tooling">比例</system:String>
+    <system:String x:Key="label_process_method">方法</system:String>
+    <system:String x:Key="label_process_thickness_tolerance">溢鍍量</system:String>
+    <system:String x:Key="label_process_monitor">監控片</system:String>
+    <system:String x:Key="label_process_crucible">坩鍋</system:String>
+    <system:String x:Key="label_process_soak_number">融藥組別</system:String>
+    <system:String x:Key="label_process_gas_method">通氧方法</system:String>
+    <system:String x:Key="label_process_vacuum_flow">真空／流量</system:String>
+    <system:String x:Key="label_process_vacuum_wait">等待真空</system:String>
+    <system:String x:Key="label_process_deposit_time_max">最大時間</system:String>
+    <system:String x:Key="label_process_ionsrc_number">離子源</system:String>
+    <!-- Label_XTC3_Editor -->
+    <system:String x:Key="label_xtc3_material">Name</system:String>
+    <system:String x:Key="label_xtc3_rt1">RT1</system:String>
+    <system:String x:Key="label_xtc3_sp1">SP1</system:String>
+    <system:String x:Key="label_xtc3_st1">ST1</system:String>
+    <system:String x:Key="label_xtc3_rt2">RT2</system:String>
+    <system:String x:Key="label_xtc3_sp2">SP2</system:String>
+    <system:String x:Key="label_xtc3_st2">ST2</system:String>
+    <system:String x:Key="label_xtc3_sweep1">SW1</system:String>
+    <system:String x:Key="label_xtc3_sweep2">SW2</system:String>
+    <system:String x:Key="label_xtc3_rate">Rate</system:String>
+    <system:String x:Key="label_xtc3_rw_hold">RW Hold</system:String>
+    <system:String x:Key="label_xtc3_rw_accuracy">RW Acr</system:String>
+    <system:String x:Key="label_xtc3_tooling1">Tooling1</system:String>
+    <system:String x:Key="label_xtc3_tooling2">Tooling2</system:String>
+    <system:String x:Key="label_xtc3_control_gain">P</system:String>
+    <system:String x:Key="label_xtc3_control_time_const">I</system:String>
+    <system:String x:Key="label_xtc3_control_dead_time">D</system:String>
+    <system:String x:Key="label_xtc3_max_power">MaxPw</system:String>
+    <system:String x:Key="label_xtc3_min_power">MinPw</system:String>
+    <system:String x:Key="label_xtc3_density">Density</system:String>
+    <system:String x:Key="label_xtc3_zratio">Zratio</system:String>
+    <system:String x:Key="label_xtc3_control_delay">CtrlDelay</system:String>
+    <!-- Label_EGun_Editor -->
+    <system:String x:Key="label_egun_number">電子槍</system:String>
+    <system:String x:Key="label_egun_material">NAME</system:String>
+    <system:String x:Key="label_egun_tr1">TR1</system:String>
+    <system:String x:Key="label_egun_ts1">TS1</system:String>
+    <system:String x:Key="label_egun_tr2">TR2</system:String>
+    <system:String x:Key="label_egun_ts2">TS2</system:String>
+    <system:String x:Key="label_egun_tr3">TR3</system:String>
+    <system:String x:Key="label_egun_ts3">TS3</system:String>
+    <system:String x:Key="label_egun_pw1">PW1</system:String>
+    <system:String x:Key="label_egun_pw2">PW2</system:String>
+    <system:String x:Key="label_egun_pw3">PW3</system:String>
+    <system:String x:Key="label_egun_sw1">SW1</system:String>
+    <system:String x:Key="label_egun_sw2">SW2</system:String>
+    <system:String x:Key="label_egun_sw3">SW3</system:String>
+    <system:String x:Key="label_egun_shutter_number">遮板</system:String>
+    <system:String x:Key="label_egun_masker">修正板</system:String>
+    <system:String x:Key="label_egun_rate">速率</system:String>
+    <system:String x:Key="label_egun_density">密度</system:String>
+    <system:String x:Key="label_egun_zfactor">ZFactor</system:String>
+    <!-- Label_IonSrc_Editor -->
+    <system:String x:Key="label_ionsrc_program">組別</system:String>
+    <system:String x:Key="label_ionsrc_number">離子源</system:String>
+    <system:String x:Key="label_ionsrc_name">Name</system:String>
+    <system:String x:Key="label_ionsrc_gas1">氣體1_Ar</system:String>
+    <system:String x:Key="label_ionsrc_gas2">氣體2_O2</system:String>
+    <system:String x:Key="label_ionsrc_emission_current">Emi電流</system:String>
+    <system:String x:Key="label_ionsrc_neutralizer_current">中和電流</system:String>
+    <system:String x:Key="label_ionsrc_anode_voltage" xml:space="preserve">陽極電壓</system:String>
+    <system:String x:Key="label_ionsrc_anode_current" xml:space="preserve">陽極電流</system:String>
+    <system:String x:Key="label_ionsrc_discharge_voltage">Dis電壓</system:String>
+    <system:String x:Key="label_ionsrc_discharge_current">Dis電流</system:String>
+    <system:String x:Key="label_ionsrc_adjust_time">調整時間</system:String>
+    <system:String x:Key="label_ionsrc_master_channel">Master CH</system:String>
+    <system:String x:Key="label_ionsrc_shutter_number">遮板</system:String>
+    <system:String x:Key="label_ionsrc_open_shutter">開遮板</system:String>
+    <system:String x:Key="label_ionsrc_close_shutter">關遮板</system:String>
+    <system:String x:Key="label_ionsrc_beam_off">Beam Off</system:String>
+    <system:String x:Key="label_ionsrc_pre_deposit_advance"  xml:space="preserve">鍍前提前</system:String>
+    <system:String x:Key="label_ionsrc_post_deposit_delay" xml:space="preserve">鍍後延遲</system:String>
+    <system:String x:Key="label_bias_voltage">Bias電壓</system:String>
+    <system:String x:Key="label_bias_current">Bias電流</system:String>
+    <system:String x:Key="label_bias_power">Bias功率</system:String>
+    <!-- Label_Test -->
+    <system:String x:Key="label_test_command">命令</system:String>
+    <system:String x:Key="label_test_value">數值</system:String>
+    <system:String x:Key="label_test_power">功率：</system:String>
+    <system:String x:Key="label_test_time">時間：</system:String>
+    <!-- Label_Xtal_Test -->
+    <system:String x:Key="label_test_thickness_sp">設定膜厚：</system:String>
+    <system:String x:Key="label_test_tooling">比例：</system:String>
+    <system:String x:Key="label_test_density">密度：</system:String>
+    <system:String x:Key="label_test_zratio">Z-Ratio:</system:String>
+    <system:String x:Key="label_test_thickness_pv">現在膜厚：</system:String>
+    <system:String x:Key="label_test_rate_pv">速率：</system:String>
+    <system:String x:Key="label_test_life">壽命：</system:String>
+    <system:String x:Key="label_test_frequency">頻率：</system:String>
+    <system:String x:Key="label_test_end_process">EOP：</system:String>
+    <system:String x:Key="label_test_state">狀態：</system:String>
+    <system:String x:Key="label_test_deposit_state">Deposit</system:String>
+    <system:String x:Key="label_test_idle_state">Idle</system:String>
+    <!-- Label_Sweep_Editor -->
+    <system:String x:Key="label_sweep_material">Name</system:String>
+    <system:String x:Key="label_sweep_xp">XP</system:String>
+    <system:String x:Key="label_sweep_yp">YP</system:String>
+    <system:String x:Key="label_sweep_xs">XS</system:String>
+    <system:String x:Key="label_sweep_ys">YS</system:String>
+    <system:String x:Key="label_sweep_r">R</system:String>
+    <system:String x:Key="label_sweep_t">T</system:String>
+    <system:String x:Key="label_sweep_n">N</system:String>
+    <!-- Label_IonSrc_Test -->
+    <system:String x:Key="label_test_master_channel">Master:</system:String>
+    <system:String x:Key="label_test_program">組別：</system:String>
+    <system:String x:Key="label_test_gas1_flow">氣體 1:</system:String>
+    <system:String x:Key="label_test_gas2_flow">氣體 2:</system:String>
+    <system:String x:Key="label_test_discharge_voltage">Dis 電壓：</system:String>
+    <system:String x:Key="label_test_discharge_current">Dis 電流：</system:String>
+    <system:String x:Key="label_test_emission_current">Emi 電流：</system:String>
+    <system:String x:Key="label_test_anode_voltage">陽極電壓：</system:String>
+    <system:String x:Key="label_test_anode_current">陽極電流：</system:String>
+    <system:String x:Key="label_test_neutralizer_current">中和電流：</system:String>
+    <!-- Label_PLC_Test -->
+    <system:String x:Key="label_test_chamber_vacuum">真空度：</system:String>
+    <system:String x:Key="label_test_chamber_gas">氧流量：</system:String>
+    <system:String x:Key="label_test_crucible_number">坩鍋：</system:String>
+    <system:String x:Key="label_test_crystal_number">振盪片：</system:String>
+    <system:String x:Key="label_test_polycold_temp">冷凍機溫度：</system:String>
+    <system:String x:Key="label_test_rotate_speed">迴轉轉速：</system:String>
+    <system:String x:Key="label_test_heater_temp">加熱器溫度：</system:String>
+    <system:String x:Key="label_test_pump_time">排氣時間：</system:String>
+    <!-- Label_Others -->
+    <system:String x:Key="label_group_vacuum">真空度</system:String>
+    <system:String x:Key="label_group_pump_time">排氣時間</system:String>
+    <system:String x:Key="label_group_heater_temp">加熱器</system:String>
+    <system:String x:Key="label_start_vacuum">起始真空：</system:String>
+    <system:String x:Key="label_vacuum_wait">等待真空：</system:String>
+    <system:String x:Key="label_time_setpoint">設定時間：</system:String>
+    <system:String x:Key="label_current_time">現在時間：</system:String>
+    <system:String x:Key="label_remain_time">剩餘時間：</system:String>
+    <system:String x:Key="label_xtal_life_setpoint">設定值：</system:String>
+    <system:String x:Key="label_count_down">倒數：</system:String>
+    <system:String x:Key="label_start_layer">起始膜層：</system:String>
+    <system:String x:Key="label_remain_thickness">剩餘膜厚：</system:String>
+    <system:String x:Key="label_zero_thickness">膜厚歸零</system:String>
+    <system:String x:Key="label_soak_phase">階段：</system:String>
+    <system:String x:Key="label_soak_power">功率：</system:String>
+    <system:String x:Key="label_soak_remain_time">時間：</system:String>
+    <system:String x:Key="label_soak_sweep">掃描：</system:String>
+    <system:String x:Key="label_gas1_flow">Ar 流量：</system:String>
+    <system:String x:Key="label_gas2_flow">O2 流量：</system:String>
+    <system:String x:Key="label_neutralizer_current">中和電流：</system:String>
+    <system:String x:Key="label_emission_current">Emission 電流：</system:String>
+    <system:String x:Key="label_anode_voltage">陽極電壓：</system:String>
+    <system:String x:Key="label_anode_current">陽極電流：</system:String>
+    <system:String x:Key="label_discharge_voltage">Discharge 電壓：</system:String>
+    <system:String x:Key="label_discharge_current">Discharge 電流：</system:String>
+    <system:String x:Key="label_adjust_time">調整時間：</system:String>
+    <system:String x:Key="label_vent_mode">洩氣模式：</system:String>
+    <system:String x:Key="label_final_thickness">最終膜厚：</system:String>
+    <system:String x:Key="label_password_old">舊密碼：</system:String>
+    <system:String x:Key="label_password_new">新密碼：</system:String>
+    <system:String x:Key="label_password_confirm">確認密碼：</system:String>
+    <system:String x:Key="label_password_input">密碼：</system:String>
+    <system:String x:Key="label_finish_normal">鍍膜結束</system:String>
+    <system:String x:Key="label_finish_abnormal">鍍膜中斷</system:String>
+    <system:String x:Key="label_ionsrc_delay">離子源延遲：</system:String>
+    <system:String x:Key="label_give_up">鍍膜程序結束中，請稍候</system:String>
+    <system:String x:Key="label_unit_minute">分鐘</system:String>
+    <system:String x:Key="label_calibration_xp_offset">XP Offset：</system:String>
+    <system:String x:Key="label_calibration_yp_offset">YP Offset：</system:String>
+    <system:String x:Key="label_calibration_xs_ratio">XS Ratio：</system:String>
+    <system:String x:Key="label_calibration_ys_ratio">YS Ratio：</system:String>
+    <system:String x:Key="label_calibration_gun1">Gun1</system:String>
+    <system:String x:Key="label_calibration_gun2">Gun2</system:String>
+
+    <!-- Device -->
+    <system:String x:Key="device_plc">PLC</system:String>
+    <system:String x:Key="device_xtal">石英膜厚計</system:String>
+    <system:String x:Key="device_ionsrc">離子源</system:String>
+    <!-- State -->
+    <system:String x:Key="state_plc_close">PLC Close</system:String>
+    <system:String x:Key="state_plc_ready">PLC Ready</system:String>
+    <system:String x:Key="state_plc_pumping">PLC Pumping</system:String>
+    <system:String x:Key="state_plc_idle">PLC Idle</system:String>
+    <system:String x:Key="state_plc_deposit">PLC Deposit</system:String>
+    <system:String x:Key="state_plc_venting">PLC Venting</system:String>
+    <system:String x:Key="state_xtal_close">Xtal Close</system:String>
+    <system:String x:Key="state_xtal_ready">Xtal Ready</system:String>
+    <system:String x:Key="state_xtal_idle">Xtal Idle</system:String>
+    <system:String x:Key="state_xtal_deposit">Xtal Deposit</system:String>
+    <system:String x:Key="state_ionsrc_close">IonSrc Close</system:String>
+    <system:String x:Key="state_ionsrc_ready">IonSrc Ready</system:String>
+    <system:String x:Key="state_ionsrc_beam_on">IonSrc Beam On</system:String>
+    <system:String x:Key="state_process_initial">Process Initial</system:String>
+    <system:String x:Key="state_process_ready">Process Ready</system:String>
+    <system:String x:Key="state_process_pre_deposit">Process PreDeposit</system:String>
+    <system:String x:Key="state_process_deposit">Process Deposit</system:String>
+    <system:String x:Key="state_process_post_deposit">Process PostDeposit</system:String>
+    <system:String x:Key="state_process_idle">Process Idle</system:String>
+    <system:String x:Key="state_process_paused">Process Paused</system:String>
+    <!-- Action -->
+    <system:String x:Key="action_initial">Initial</system:String>
+    <system:String x:Key="action_check_pump_time">檢查排氣時間</system:String>
+    <system:String x:Key="action_check_vacuum">檢查真空度</system:String>
+    <system:String x:Key="action_open_o2_valve">開啟氧氣閥</system:String>
+    <system:String x:Key="action_egun_power_on">開啟電子槍</system:String>
+    <system:String x:Key="action_control_crucible">坩鍋定位</system:String>
+    <system:String x:Key="action_control_masker">修正板定位</system:String>
+    <system:String x:Key="action_o2_presend">預送氧氣</system:String>
+    <system:String x:Key="action_check_environment">檢查環境</system:String>
+    <system:String x:Key="action_control_gas">控制氣體</system:String>
+    <system:String x:Key="action_check_crucible">檢查坩鍋位置</system:String>
+    <system:String x:Key="action_control_egun">電子槍預融</system:String>
+    <system:String x:Key="action_control_xtal">設定膜厚計</system:String>
+    <system:String x:Key="action_control_bias">開啟IAD2.0</system:String>
+    <system:String x:Key="action_control_ionsrc">調節離子源</system:String>
+    <system:String x:Key="action_open_shutter">開啟遮板</system:String>
+    <system:String x:Key="action_in_deposit">鍍膜中</system:String>
+    <system:String x:Key="action_close_shutter">關閉遮板</system:String>
+    <system:String x:Key="action_egun_zero_power">電子槍功率歸零</system:String>
+    <system:String x:Key="action_ionsrc_beam_off">離子源 Beam Off</system:String>
+    <system:String x:Key="action_o2_zero_flow">氧流量歸零</system:String>
+    <system:String x:Key="action_finish_layer">結束現在膜層</system:String>
+    <system:String x:Key="action_finish_all_layer">結束所有膜層</system:String>
+    <system:String x:Key="action_close_o2_valve">關閉氧氣閥</system:String>
+    <system:String x:Key="action_close_ionsrc">關閉離子源</system:String>
+    <system:String x:Key="action_close_bias">關閉IAD2.0</system:String>
+    <system:String x:Key="action_close_egun">關閉電子槍</system:String>
+    <system:String x:Key="action_final">Final</system:String>
+    <!-- Log -->
+    <system:String x:Key="log_process_file">檔案名稱：</system:String>
+    <system:String x:Key="log_start_time">起始時間：</system:String>
+    <system:String x:Key="log_end_time">結束時間：</system:String>
+    <system:String x:Key="log_start_vacuum">起始真空：</system:String>
+    <system:String x:Key="log_current_vacuum">現在真空：</system:String>
+    <system:String x:Key="log_pump_time">排氣時間：</system:String>
+    <system:String x:Key="log_total_ratio">總比例：</system:String>
+    <system:String x:Key="log_chamber_temp">腔體溫度：</system:String>
+    <system:String x:Key="log_layer_number">膜層：</system:String>
+    <system:String x:Key="log_method">方法：</system:String>
+    <system:String x:Key="log_tooling">比例：</system:String>
+    <system:String x:Key="log_thickness_tolerance">溢鍍量：</system:String>
+    <system:String x:Key="log_thickness_setpoint">設定膜厚：</system:String>
+    <system:String x:Key="log_rate_setpoint">設定速率：</system:String>
+    <system:String x:Key="log_power_setpoint">設定功率：</system:String>
+    <system:String x:Key="log_crucible_position">坩鍋位置：</system:String>
+    <system:String x:Key="log_rotate_speed">迴轉轉速：</system:String>
+    <system:String x:Key="log_xtal_life">石英壽命：</system:String>
+    <system:String x:Key="log_polycold_temp">冷凍機溫度：</system:String>
+    <system:String x:Key="log_manual_change_layer">手動換層</system:String>
+    <system:String x:Key="log_deposit_stopped">鍍膜中斷</system:String>
+    <system:String x:Key="log_deposit_stopped_time">中斷時間：</system:String>
+    <system:String x:Key="log_deposit_finished">鍍膜結束</system:String>
+    <system:String x:Key="log_deposit_total_time">總時間：</system:String>
+    <system:String x:Key="log_read_layer">膜層：</system:String>
+    <system:String x:Key="log_info_change_display_language">Please restart program to change the display language.</system:String>
+    <!-- Info -->
+    <system:String x:Key="info_choose_process_file">請選取製程檔</system:String>
+    <system:String x:Key="info_material_name_empty">膜材名稱空白</system:String>
+    <system:String x:Key="info_material_name_repeat">膜材名稱重複</system:String>
+    <system:String x:Key="info_save_data_success">資料儲存完成</system:String>
+    <system:String x:Key="info_save_data_fail">資料儲存失敗</system:String>
+    <system:String x:Key="info_material_input_error">膜材輸入錯誤</system:String>
+    <system:String x:Key="info_method_input_error">方法輸入錯誤</system:String>
+    <system:String x:Key="info_layer_number_input_error">膜層輸入錯誤</system:String>
+    <system:String x:Key="info_thickness_input_error">膜厚輸入錯誤</system:String>
+    <system:String x:Key="info_change_crystal">請更換振盪片</system:String>
+    <system:String x:Key="info_change_display_language">請重新開啟程式以變更顯示語言</system:String>
+    <system:String x:Key="info_password_incorrect">密碼錯誤</system:String>
+    <system:String x:Key="info_password_empty">請輸入新密碼</system:String>
+    <system:String x:Key="info_exit_confirm">鍍膜程序尚未結束，確定結束程式？</system:String>
+    <system:String x:Key="info_prompt_save_config">設定檔內容已變改，是否儲存設定？</system:String>
+    <system:String x:Key="info_prompt_save_before_exit">離開前是否儲存檔案？</system:String>
+    <system:String x:Key="info_data_format_error">資料格式錯誤</system:String>
+    <system:String x:Key="info_skip_confirm">確定要略過當前步驟？</system:String>
+    <!-- Error -->
+    <system:String x:Key="error_exceed_max_deposit_time">超過最大蒸鍍時間</system:String>
+    <system:String x:Key="error_egun_shutter_not_open">電子槍遮板未開啟</system:String>
+    <system:String x:Key="error_egun_shutter_not_closed">電子槍遮板未關閉</system:String>
+    <system:String x:Key="error_boat_shutter_not_open">電極遮板未開啟</system:String>
+    <system:String x:Key="error_boat_shutter_not_closed">電極遮板未關閉</system:String>
+    <system:String x:Key="error_ionsrc_shutter_not_open">離子源遮板未開啟</system:String>
+    <system:String x:Key="error_ionsrc_shutter_not_closed">離子源遮板未關閉</system:String>
+    <system:String x:Key="error_crystal_fail">振盪片異常</system:String>
+    <system:String x:Key="error_exceed_max_power">已達最大功率</system:String>
+    <system:String x:Key="error_ionsrc_fail">離子源異常中止</system:String>
+    <system:String x:Key="error_deposit_rate_abnormal">鍍膜速率異常</system:String>
+    <system:String x:Key="error_rotate_speed_abnormal">轉速異常</system:String>
+    <system:String x:Key="error_polycold_temp_abnormal">冷凍機溫度異常</system:String>
+    <system:String x:Key="error_chamber_temp_abnormal">腔體溫度異常</system:String>
+    <system:String x:Key="error_chamber_gas_abnormal">腔體氧流量異常</system:String>
+    <system:String x:Key="error_egun_fail">電子槍異常中止</system:String>
+    <system:String x:Key="error_plc_alarm">機台警報</system:String>
+    <system:String x:Key="error_ionsrc_adjust_time">離子源調節時間過長</system:String>
+    <system:String x:Key="error_deposit_thick_zero">膜厚未歸零</system:String>
+    <system:String x:Key="error_predeposit_thick_abnormal">鍍前膜厚檢查異常</system:String>
+    <system:String x:Key="error_deposit_thick_abnormal">膜厚異常</system:String>
+    <system:String x:Key="error_crucible_position">坩鍋未定位</system:String>
+    <system:String x:Key="error_plc_connect">PLC連線失敗</system:String>
+    <system:String x:Key="error_xtal_connect">膜厚計連線失敗</system:String>
+    <system:String x:Key="error_ionsrc_connect">離子源連線失敗</system:String>
+    <system:String x:Key="error_plc_disconnect">PLC連線中斷</system:String>
+    <system:String x:Key="error_egun_power_zero">電子槍功率未歸零</system:String>
+    <system:String x:Key="error_bias_abnormal">偏壓電壓異常</system:String>
+    <!-- Pumping Curve -->
+    <system:String x:Key="button_pumping_curve_import">導入(.txt)</system:String>
+    <system:String x:Key="button_pumping_curve_clear">清除</system:String>
+    <system:String x:Key="button_pumping_curve_start">開始</system:String>
+    <system:String x:Key="button_pumping_curve_save">儲存</system:String>
+    <!-- Label Pumping Curve -->
+    <system:String x:Key="plot_label_pumping_curve">排氣曲線</system:String>
+    <system:String x:Key="plot_yaxis_vacuum">真空度(torr)</system:String>
+    <system:String x:Key="plot_target_pumping_curve">目標真空度</system:String>
+    <system:String x:Key="plot_current_pumping_curve">即時真空度</system:String>
+
+
+    <x:ArrayExtension x:Key="list_layer_method" Type="system:String">
+        <system:String>SOAK</system:String>
+        <system:String>CLEAN</system:String>
+        <system:String>XTL</system:String>
+        <system:String>TIME</system:String>
+        <system:String>S1BOAT</system:String>
+        <system:String>S2BOAT</system:String>
+        <system:String>S3BOAT</system:String>
+        <system:String>S4BOAT</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_egun" Type="system:String">
+        <system:String>EGun1</system:String>
+        <system:String>EGun2</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_boat" Type="system:String">
+        <system:String>S1BOAT</system:String>
+        <system:String>S2BOAT</system:String>
+        <system:String>S3BOAT</system:String>
+        <system:String>S4BOAT</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_deposit_source" Type="system:String">
+        <system:String>EGun1</system:String>
+        <system:String>EGun2</system:String>
+        <system:String>S1BOAT</system:String>
+        <system:String>S2BOAT</system:String>
+        <system:String>S3BOAT</system:String>
+        <system:String>S4BOAT</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_control_mode" Type="system:String">
+        <system:String>Auto</system:String>
+        <system:String>Manual</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_baud_rate" Type="system:String">
+        <system:String>9600</system:String>
+        <system:String>19200</system:String>
+        <system:String>38400</system:String>
+        <system:String>115200</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_log_column" Type="system:String">
+        <system:String>時間</system:String>
+        <system:String>膜厚</system:String>
+        <system:String>速率</system:String>
+        <system:String>真空</system:String>
+        <system:String>氧流量</system:String>
+        <system:String>功率</system:String>
+        <system:String>溫度</system:String>
+        <system:String>Ar流量</system:String>
+        <system:String>O2流量</system:String>
+        <system:String>Ano.V</system:String>
+        <system:String>Ano.I</system:String>
+        <system:String>Fil.I</system:String>
+        <system:String>Neu.I</system:String>
+        <system:String>Xtal壽命</system:String>
+        <!--<system:String>BiasV</system:String>
+        <system:String>BiasI</system:String>
+        <system:String>BiasP</system:String>-->
+    </x:ArrayExtension>
+
+    <!-- 20251126 added: ContinueDialog -->
+    <system:String x:Key="title_continue_dialog">程序異常停止</system:String>
+    <system:String x:Key="label_continue_process">是否繼續製程？</system:String>
+    <system:String x:Key="label_layer_colon">膜層：</system:String>
+    <system:String x:Key="label_remain_thickness_colon">剩餘膜厚：</system:String>
+    <system:String x:Key="label_dthickness_colon">設定膜厚：</system:String>
+    <system:String x:Key="button_yes">是</system:String>
+    <system:String x:Key="button_no">否</system:String>
+
+    <!-- XtalDetection 震盪片檢測 -->
+    <system:String x:Key="menu_test_xtal_detection">震盪片檢測</system:String>
+    <system:String x:Key="title_xtal_detection">震盪片檢測</system:String>
+    <system:String x:Key="label_detection_settings">檢測設定</system:String>
+    <system:String x:Key="label_start_position">起始位置：</system:String>
+    <system:String x:Key="label_wait_time">等待定位時間(秒)：</system:String>
+    <system:String x:Key="label_measure_time">檢測時間(秒)：</system:String>
+    <system:String x:Key="button_start_detection">開始檢測</system:String>
+    <system:String x:Key="button_stop_detection">停止</system:String>
+    <system:String x:Key="label_detection_results">檢測結果</system:String>
+    <system:String x:Key="label_mean_freq">頻率</system:String>
+    <system:String x:Key="label_deviation_rate">偏差</system:String>
+    <system:String x:Key="label_result">狀態</system:String>
+    <system:String x:Key="label_status_normal">正常</system:String>
+    <system:String x:Key="label_status_abnormal">異常</system:String>
+    <system:String x:Key="label_overall_mean">基準頻率：</system:String>
+    <system:String x:Key="label_overall_stddev">標準差：</system:String>
+    <system:String x:Key="label_overall_cv">變異量：</system:String>
+    <system:String x:Key="label_measuring_crystal">量測震盪片 </system:String>
+    <system:String x:Key="label_switching_to">切換至震盪片 </system:String>
+    <system:String x:Key="label_waiting">等待中 </system:String>
+    <system:String x:Key="label_detection_started">檢測開始</system:String>
+    <system:String x:Key="label_detection_complete">檢測完成</system:String>
+    <system:String x:Key="label_ready">就緒</system:String>
+    <system:String x:Key="label_current_freq">當前頻率：</system:String>
+    <system:String x:Key="label_connect_failed">裝置連線失敗</system:String>
+    <system:String x:Key="label_invalid_position">起始位置需為 1-6</system:String>
+    <system:String x:Key="label_invalid_wait_time">等待時間需為 1-120 秒</system:String>
+    <system:String x:Key="label_invalid_measure_time">量測時間需為 1-120 秒</system:String>
+    <system:String x:Key="label_xtal_not_connected">膜厚計未連線</system:String>
+    <system:String x:Key="label_plc_not_connected">PLC 未連線</system:String>
+    <system:String x:Key="label_simulation_mode">模擬模式</system:String>
+    <system:String x:Key="label_status_measuring">量測中</system:String>
+    <system:String x:Key="label_status_done">已完成</system:String>
+    <system:String x:Key="label_measuring_short">量測中</system:String>
+    <system:String x:Key="label_waiting_short">等待定位</system:String>
+    <system:String x:Key="label_all_normal">全部正常</system:String>
+    <system:String x:Key="label_normal_prefix">正常 </system:String>
+    <system:String x:Key="label_abnormal_prefix">異常 </system:String>
+    <system:String x:Key="label_count_suffix">片</system:String>
+    <system:String x:Key="label_crystal_prefix">第</system:String>
+    <system:String x:Key="label_abnormal_suggest_replace">片異常，建議更換</system:String>
+
+</ResourceDictionary>

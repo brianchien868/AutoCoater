@@ -1,0 +1,27 @@
+﻿<Window x:Class="Auto.FinishDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{StaticResource title_finish_dialog}" Height="250" Width="300" Style="{StaticResource FixedWindowStyle}"
+        WindowStartupLocation="CenterScreen"
+        Closed="Window_Closed">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="41*" />
+            <ColumnDefinition Width="174*"/>
+            <ColumnDefinition Width="85*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Name="DialogTitle" Grid.Column="1" Content="{StaticResource title_finish_dialog}"
+               Style="{StaticResource DialogTitleStyle}" HorizontalAlignment="Left" Margin="56,0,0,0" />
+        <Label Name="lblTotalDepositTime" Grid.Row="1" Grid.Column="1" Content="{StaticResource label_total_deposit_time}"
+               Style="{StaticResource DialogMessageStyle}" HorizontalAlignment="Left" Margin="64,0,0,0" />
+        <Button Name="btnOK" Grid.Row="2" Grid.Column="1" Content="{StaticResource button_ok}"
+                Click="btnOK_Click" HorizontalAlignment="Left" Margin="64,0,0,0" />
+    </Grid>
+</Window>

@@ -1,0 +1,675 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib"
+                    >
+    
+    <!--
+    <system:String x:Key="buttonText">Button Text</system:String>
+    <x:ArrayExtension x:Key="StringList" Type="system:String">
+        <system:String>item1</system:String>
+        <system:String>item2</system:String>
+    </x:ArrayExtension>
+    -->
+    <!-- Menu -->
+    <system:String x:Key="menu_file">File</system:String>
+    <system:String x:Key="menu_file_open">Open Process</system:String>
+    <system:String x:Key="menu_file_log">View Log Graph</system:String>
+    <system:String x:Key="menu_file_port">Com Port</system:String>
+    <system:String x:Key="menu_file_password">Password</system:String>
+    <system:String x:Key="menu_file_exit">Exit</system:String>
+    <system:String x:Key="menu_deposit">Deposit</system:String>
+    <system:String x:Key="menu_deposit_start">Start</system:String>
+    <system:String x:Key="menu_deposit_restart">Restart</system:String>
+    <system:String x:Key="menu_deposit_skip">Skip to Next</system:String>
+    <system:String x:Key="menu_deposit_stop">Stop</system:String>
+    <system:String x:Key="menu_edit">Edit</system:String>
+    <system:String x:Key="menu_edit_config">Config</system:String>
+    <system:String x:Key="menu_edit_process">Process</system:String>
+    <system:String x:Key="menu_edit_egun">EGun</system:String>
+    <system:String x:Key="menu_edit_ionsrc">IonSrc</system:String>
+    <system:String x:Key="menu_edit_material">Material</system:String>
+    <system:String x:Key="menu_test">Test</system:String>
+    <system:String x:Key="menu_test_plc">PLC</system:String>
+    <system:String x:Key="menu_test_xtal">Xtal</system:String>
+    <system:String x:Key="menu_test_ionsrc">IonSrc</system:String>
+    <system:String x:Key="menu_test_pumping_curve">PumpCurve</system:String>
+    <system:String x:Key="menu_language">Language</system:String>
+    <system:String x:Key="menu_language_en_us">English</system:String>
+    <system:String x:Key="menu_language_zh_tw">中文</system:String>
+    <!-- Tool Bar -->
+    <system:String x:Key="toolbar_open_new">New</system:String>
+    <system:String x:Key="toolbar_open_exist">Open</system:String>
+    <system:String x:Key="toolbar_save">Save</system:String>
+    <system:String x:Key="toolbar_save_as">Save as...</system:String>
+    <system:String x:Key="toolbar_import_tfc">Import from TFC</system:String>
+    <system:String x:Key="toolbar_tooling">Tooling</system:String>
+    <system:String x:Key="toolbar_insert">Insert</system:String>
+    <system:String x:Key="toolbar_delete">Delete</system:String>
+    <system:String x:Key="toolbar_move_up">Move Up</system:String>
+    <system:String x:Key="toolbar_move_down">Move Down</system:String>
+    <system:String x:Key="toolbar_previous_page">Previous Page</system:String>
+    <system:String x:Key="toolbar_next_page">Next Page</system:String>
+    <!-- Window Title -->
+    <system:String x:Key="title_alarm_dialog">Warning</system:String>
+    <system:String x:Key="title_check_pump_time">Condition Checking</system:String>
+    <system:String x:Key="title_check_xtal_life">Xtal Life</system:String>
+    <system:String x:Key="title_comport_setting">Com Port</system:String>
+    <system:String x:Key="title_config_editor">Config Editor</system:String>
+    <system:String x:Key="title_deposit_restart">Deposit Restart</system:String>
+    <system:String x:Key="title_egun_editor">EGun Editor</system:String>
+    <system:String x:Key="title_egun_power">EGun Power</system:String>
+    <system:String x:Key="title_finish_dialog">Finish</system:String>
+    <system:String x:Key="title_give_up_dialog">Deposit Stop</system:String>
+    <system:String x:Key="title_ionsrc_config">IonSrc Processing...</system:String>
+    <system:String x:Key="title_ionsrc_delay">IonSrc Delay</system:String>
+    <system:String x:Key="title_ionsrc_editor">IonSrc Editor</system:String>
+    <system:String x:Key="title_ionsrc_test">IonSrc Test</system:String>
+    <system:String x:Key="title_log_graph">Log</system:String>
+    <system:String x:Key="title_log_text">Log Text</system:String>
+    <system:String x:Key="title_main_window">Auto Coating</system:String>
+    <system:String x:Key="title_material_editor">Material Editor</system:String>
+    <system:String x:Key="title_password_dialog">Password</system:String>
+    <system:String x:Key="title_password_editor">Password Setup</system:String>
+    <system:String x:Key="title_plc_test">PLC Test</system:String>
+    <system:String x:Key="title_process_editor">Process Editor</system:String>
+    <system:String x:Key="title_vent_config">Vent Mode</system:String>
+    <system:String x:Key="title_xtal_test">Xtal Test</system:String>
+    <!-- Data Plot -->
+    <system:String x:Key="plot_title_main1">Deposit Status</system:String>
+    <system:String x:Key="plot_title_main2">Environment Status</system:String>
+    <system:String x:Key="plot_title_thick">Thickness</system:String>
+    <system:String x:Key="plot_title_rate">Rate</system:String>
+    <system:String x:Key="plot_title_power">Power</system:String>
+    <system:String x:Key="plot_title_gas">GasFlow</system:String>
+    <system:String x:Key="plot_title_vacuum">Vacuum</system:String>
+    <system:String x:Key="plot_title_temp">Temperature</system:String>
+    <system:String x:Key="plot_title_egun_power">EGun Power</system:String>
+    <system:String x:Key="plot_title_plc">PLC Test</system:String>
+    <system:String x:Key="plot_title_xtal">Xtal Test</system:String>
+    <system:String x:Key="plot_title_ionsrc">IonSrc Test</system:String>
+    <system:String x:Key="plot_xaxis_time">Time</system:String>
+    <system:String x:Key="plot_yaxis_deposit_thick">Deposit Thickness</system:String>
+    <system:String x:Key="plot_yaxis_deposit_rate">Deposit Rate</system:String>
+    <system:String x:Key="plot_yaxis_egun_power">EGun Power</system:String>
+    <system:String x:Key="plot_yaxis_chamber_gas_flow">Chamber Gas Flow</system:String>
+    <system:String x:Key="plot_yaxis_chamber_vacuum">Chamber Vacuum</system:String>
+    <system:String x:Key="plot_yaxis_chamber_temp">Temperature</system:String>
+    <system:String x:Key="plot_yaxis_gas1_flow">Ar Flow</system:String>
+    <system:String x:Key="plot_yaxis_gas2_flow">O2 Flow</system:String>
+    <system:String x:Key="plot_subset_deposit_thick">Deposit Thickness</system:String>
+    <system:String x:Key="plot_subset_deposit_rate">Deposit Rate</system:String>
+    <system:String x:Key="plot_subset_egun_power">EGun Power</system:String>
+    <system:String x:Key="plot_subset_chamber_gas_flow">Chamber Gas Flow</system:String>
+    <system:String x:Key="plot_subset_chamber_vacuum">Chamber Vacuum</system:String>
+    <system:String x:Key="plot_subset_chamber_temp">Temperature</system:String>
+    <system:String x:Key="plot_subset_gas1_flow">Ar Flow</system:String>
+    <system:String x:Key="plot_subset_gas2_flow">O2 Flow</system:String>
+    <!-- Button_Editor -->
+    <system:String x:Key="button_open_new">New</system:String>
+    <system:String x:Key="button_open_exist">Open</system:String>
+    <system:String x:Key="button_save">Save</system:String>
+    <system:String x:Key="button_save_as">Save As</system:String>
+    <system:String x:Key="button_insert">Insert</system:String>
+    <system:String x:Key="button_delete">Delete</system:String>
+    <system:String x:Key="button_move_up">Move Up</system:String>
+    <system:String x:Key="button_move_down">Move Down</system:String>
+    <system:String x:Key="button_previous_page">Prev Page</system:String>
+    <system:String x:Key="button_next_page">Next Page</system:String>
+    <system:String x:Key="button_add">Add</system:String>
+    <system:String x:Key="button_modify">Modify</system:String>
+    <!-- Button_Log_Viewer -->
+    <system:String x:Key="button_open_file">Open</system:String>
+    <system:String x:Key="button_prev_layer">Prev Layer</system:String>
+    <system:String x:Key="button_next_layer">Next Layer</system:String>
+    <!-- Button_Main -->
+    <system:String x:Key="button_increase_power">Incr. Power</system:String>
+    <system:String x:Key="button_decrease_power">Decr. Power</system:String>
+    <system:String x:Key="button_increase_o2">Incr. O2</system:String>
+    <system:String x:Key="button_decrease_o2">Decr. O2</system:String>
+    <system:String x:Key="button_skip">Skip</system:String>
+    <system:String x:Key="button_give_up">Give Up</system:String>
+    <system:String x:Key="button_auto">Auto</system:String>
+    <system:String x:Key="button_manual">Manual</system:String>
+    <!-- Button_Dialog -->
+    <system:String x:Key="button_ok">OK</system:String>
+    <system:String x:Key="button_cancel">Cancel</system:String>
+    <system:String x:Key="button_confirm_start">Confirm Start</system:String>
+    <!-- ProcessFileConfirmDialog -->
+    <system:String x:Key="title_confirm_process_file">Confirm Process File</system:String>
+    <system:String x:Key="label_confirm_process_file">Current process file:</system:String>
+    <system:String x:Key="label_confirm_process_file_again">Please confirm again:</system:String>
+    <system:String x:Key="label_confirm_checkbox">I confirm the process file is correct</system:String>
+    <system:String x:Key="button_pause">Pause</system:String>
+    <system:String x:Key="button_resume">Resume</system:String>
+    <!-- Button_Test -->
+    <system:String x:Key="button_connect">Connect</system:String>
+    <system:String x:Key="button_disconnect">Disconnect</system:String>
+    <system:String x:Key="button_start">Start</system:String>
+    <system:String x:Key="button_stop">Stop</system:String>
+    <system:String x:Key="button_reset">Reset</system:String>
+    <system:String x:Key="button_send">Send</system:String>
+    <system:String x:Key="button_status_start">Read</system:String>
+    <system:String x:Key="button_status_stop">Stop</system:String>
+    <!-- Button_Test_PLC -->
+    <system:String x:Key="button_chamber_gas_on">Gas On</system:String>
+    <system:String x:Key="button_chamber_gas_off"> Gas Off</system:String>
+    <system:String x:Key="button_set_chamber_gas">Set Chb. Gas</system:String>
+    <system:String x:Key="button_ionsrc_gas_on">IonSrc On</system:String>
+    <system:String x:Key="button_ionsrc_gas_off">IonSrc Off</system:String>
+    <system:String x:Key="button_left_masker_on">Left Masker On</system:String>
+    <system:String x:Key="button_left_masker_off">Left Masker Off</system:String>
+    <system:String x:Key="button_right_masker_on">Right Masker On</system:String>
+    <system:String x:Key="button_right_masker_off">Right Masker Off</system:String>
+    <system:String x:Key="button_shutter1_on">Shutter 1 On</system:String>
+    <system:String x:Key="button_shutter1_off">Shutter 1 Off</system:String>
+    <system:String x:Key="button_shutter2_on">Shutter 2 On</system:String>
+    <system:String x:Key="button_shutter2_off">Shutter 2 Off</system:String>
+    <system:String x:Key="button_shutter3_on">Shutter 3 On</system:String>
+    <system:String x:Key="button_shutter3_off">Shutter 3 Off</system:String>
+    <system:String x:Key="button_egun_power_on">EGun Pw On</system:String>
+    <system:String x:Key="button_egun_power_off">EGun Pw Off</system:String>
+    <system:String x:Key="button_acc_on">ACC On</system:String>
+    <system:String x:Key="button_fil_on">FIL On</system:String>
+    <system:String x:Key="button_off">OFF</system:String>
+    <system:String x:Key="button_sweep">Sweep</system:String>
+    <system:String x:Key="button_crucible">Crucible</system:String>
+    <system:String x:Key="button_zero_power">Zero Power</system:String>
+    <system:String x:Key="button_set_power">Set Power</system:String>
+    <system:String x:Key="button_boat_s1_on">Boat S1 On</system:String>
+    <system:String x:Key="button_boat_s1_off">Boat S1 Off</system:String>
+    <system:String x:Key="button_boat_s2_on">Boat S2 On</system:String>
+    <system:String x:Key="button_boat_s2_off">Boat S2 Off</system:String>
+    <system:String x:Key="button_boat_s3_on">Boat S3 On</system:String>
+    <system:String x:Key="button_boat_s3_off">Boat S3 Off</system:String>
+    <system:String x:Key="button_boat_s4_on">Boat S4 On</system:String>
+    <system:String x:Key="button_boat_s4_off">Boat S4 Off</system:String>
+    <system:String x:Key="button_crystal_switch">XtalSwith</system:String>
+    <system:String x:Key="button_set_bias">SetIAD2.0</system:String>
+    <system:String x:Key="button_bias_zero">IAD2.0 Zero</system:String>
+    <system:String x:Key="button_bias_on">IAD2.0 On</system:String>
+    <system:String x:Key="button_bias_off">IAD2.0 Off</system:String>
+    <!-- Button_Test_Xtal -->
+    <system:String x:Key="button_thickness_setpoint">Final Thickness</system:String>
+    <system:String x:Key="button_current_thickness">Current Thickness</system:String>
+    <system:String x:Key="button_rate">Rate</system:String>
+    <system:String x:Key="button_life">Life</system:String>
+    <system:String x:Key="button_tooling">Tooling</system:String>
+    <system:String x:Key="button_density">Density</system:String>
+    <system:String x:Key="button_zratio">Z-Ratio</system:String>
+    <system:String x:Key="button_frequency">Frequency</system:String>
+    <system:String x:Key="button_remote_start">START</system:String>
+    <system:String x:Key="button_remote_stop">STOP</system:String>
+    <system:String x:Key="button_remote_reset">RESET</system:String>
+    <system:String x:Key="button_remote_zero_thickness">ZERO</system:String>
+    <!-- Button_Test_IonSrc -->
+    <system:String x:Key="button_set_program">Program</system:String>
+    <system:String x:Key="button_set_master_channel">Master</system:String>
+    <system:String x:Key="button_gas1">Gas 1</system:String>
+    <system:String x:Key="button_gas2">Gas 2</system:String>
+    <system:String x:Key="button_gas3">Gas 3</system:String>
+    <system:String x:Key="button_gas4">Gas 4</system:String>
+    <system:String x:Key="button_beam_on">Beam On</system:String>
+    <system:String x:Key="button_beam_off">Beam Off</system:String>
+    <system:String x:Key="button_anode_voltage">Anode Voltage</system:String>
+    <system:String x:Key="button_anode_current">Anode Current</system:String>
+    <system:String x:Key="button_discharge_voltage">Dis. Voltage</system:String>
+    <system:String x:Key="button_discharge_current">Dis. Current</system:String>
+    <system:String x:Key="button_emission_current">Emi Amps</system:String>
+    <system:String x:Key="button_neutralizer_current">Neut. Current</system:String>
+    <!-- Label_Main -->
+    <system:String x:Key="label_layer_info">Layer: &#160;</system:String>
+    <system:String x:Key="label_method">Method: &#160;</system:String>
+    <system:String x:Key="label_material">Material: &#160;</system:String>
+    <system:String x:Key="label_crucible_position">Crucible: &#160;</system:String>
+    <system:String x:Key="label_deposit_source">Source: &#160;</system:String>
+    <system:String x:Key="label_egun_sweep">Sweep: &#160;</system:String>
+    <system:String x:Key="label_xtal_life">Life: &#160;</system:String>
+    <system:String x:Key="label_crystal_number">Crystal: &#160;</system:String>
+    <system:String x:Key="label_layer_deposit_time">Layer Time: &#160;</system:String>
+    <system:String x:Key="label_total_deposit_time">Total Time: &#160;</system:String>
+    <system:String x:Key="label_thickness_sp">Thick SV: &#160;</system:String>
+    <system:String x:Key="label_thickness_pv">Thick PV: &#160;</system:String>
+    <system:String x:Key="label_rate_sp">Rate SV: &#160;</system:String>
+    <system:String x:Key="label_rate_pv">Rate PV: &#160;</system:String>
+    <system:String x:Key="label_power_sp">Power SV: &#160;</system:String>
+    <system:String x:Key="label_power_pv">Power PV: &#160;</system:String>
+    <system:String x:Key="label_gas_flow_sp">Gas SV: &#160;</system:String>
+    <system:String x:Key="label_gas_flow_pv">Gas PV: &#160;</system:String>
+    <system:String x:Key="label_vacuum_sp">Vac SV: &#160;</system:String>
+    <system:String x:Key="label_vacuum_pv">Vac PV: &#160;</system:String>
+    <system:String x:Key="label_layer_change_mode">Layer Mode: &#160;</system:String>
+    <system:String x:Key="label_rate_control">Rate Control: &#160;</system:String>
+    <!-- Label_ComPort_Config -->
+    <system:String x:Key="label_plc">PLC: </system:String>
+    <system:String x:Key="label_xtal">Xtal: </system:String>
+    <system:String x:Key="label_ionsrc">IonSrc: </system:String>
+    <system:String x:Key="label_port_name">Port Name</system:String>
+    <system:String x:Key="label_baud_rate">Baud Rate</system:String>
+    <!-- Label_Config_Editor -->
+    <system:String x:Key="label_config_group_parameters1">Parameters 1</system:String>
+    <system:String x:Key="label_config_group_parameters2">Parameters 2</system:String>
+    <system:String x:Key="label_config_group_condition">Condition</system:String>
+    <system:String x:Key="label_config_group_increment">Adjust Increment</system:String>
+    <system:String x:Key="label_config_group_factor">Adjust Factor</system:String>
+    <system:String x:Key="label_config_group_power_limit">Power Limit</system:String>
+    <system:String x:Key="label_config_start_vacuum">Start Vacuum</system:String>
+    <system:String x:Key="label_config_pump_time">Pump Time</system:String>
+    <system:String x:Key="label_config_xtal_life">Xtal Life</system:String>
+    <system:String x:Key="label_config_stable_time">Vacuum Stable Time</system:String>
+    <system:String x:Key="label_config_polycold_temp">Polycold Temp</system:String>
+    <system:String x:Key="label_config_rotate_speed">Rotate Speed</system:String>
+    <system:String x:Key="label_config_ionsrc_shutter_delay">IonSrc Shutter Delay</system:String>
+    <system:String x:Key="label_config_rate_control_delay">Rate Control Delay</system:String>
+    <system:String x:Key="label_config_predeposit_thickness_max">PreDeposit Thickness Max</system:String>
+    <system:String x:Key="label_config_predeposit_thickness_min">PreDeposit Thickness Min</system:String>
+    <system:String x:Key="label_config_optical_monitor">Optical Monitor</system:String>
+    <system:String x:Key="label_config_xtal_monitor">Xtal Monitor</system:String>
+    <system:String x:Key="label_config_vent_mode">Vent Mode</system:String>
+    <system:String x:Key="label_config_speed_check">Speed Check</system:String>
+    <system:String x:Key="label_config_vacuum_unit">Vacuum Unit</system:String>
+    <system:String x:Key="label_config_gas_increment">Gas Increment</system:String>
+    <system:String x:Key="label_config_vacuum_increment">Vacuum Increment</system:String>
+    <system:String x:Key="label_config_power_increment">Power Increment</system:String>
+    <system:String x:Key="label_config_gas_factor">Gas Factor</system:String>
+    <system:String x:Key="label_config_egun_high_factor">EGun High Factor</system:String>
+    <system:String x:Key="label_config_egun_low_factor">EGun Low Factor</system:String>
+    <system:String x:Key="label_config_boat_high_factor">Boat High Factor</system:String>
+    <system:String x:Key="label_config_boat_low_factor">Boat Low Factor</system:String>
+    <system:String x:Key="label_config_egun_high_max">EGun High Max</system:String>
+    <system:String x:Key="label_config_egun_high_min">EGun High Min</system:String>
+    <system:String x:Key="label_config_egun_low_max">EGun Low Max</system:String>
+    <system:String x:Key="label_config_egun_low_min">EGun Low Min</system:String>
+    <system:String x:Key="label_config_boat_high_max">Boat High Max</system:String>
+    <system:String x:Key="label_config_boat_high_min">Boat High Min</system:String>
+    <system:String x:Key="label_config_boat_low_max">Boat Low Max</system:String>
+    <system:String x:Key="label_config_boat_low_min">Boat Low Min</system:String>
+    <system:String x:Key="label_config_group_rate_factor">Rate PID Control</system:String>
+    <system:String x:Key="label_pid_control_enable">Enable Rate PID Control</system:String>
+    <system:String x:Key="label_config_rate_kp">Proportional</system:String>
+    <system:String x:Key="label_config_rate_ki">Integral</system:String>
+    <system:String x:Key="label_config_rate_kd">Derivative</system:String>
+    <!-- Label_Editor_Common -->
+    <system:String x:Key="label_editor_file_name">File Name:</system:String>
+    <system:String x:Key="label_editor_total_rows">Total Rows:</system:String>
+    <system:String x:Key="label_editor_total_ratio">Total Ratio:</system:String>
+    <system:String x:Key="label_editor_ionsrc_delay">IonSrc Delay:</system:String>
+    <system:String x:Key="label_editor_chamber_temp">Temperature:</system:String>
+    <system:String x:Key="label_editor_material_name">Material Name:</system:String>
+    <system:String x:Key="label_editor_data_source">Data Source:</system:String>
+    <system:String x:Key="label_editor_process_file">Process File:</system:String>
+    <system:String x:Key="label_editor_total_layers">Total Layers:</system:String>
+    <system:String x:Key="label_editor_from">From:</system:String>
+    <system:String x:Key="label_editor_to">To:</system:String>
+    <system:String x:Key="label_editor_tooling">Tooling:</system:String>
+    <system:String x:Key="label_editor_material">Material:</system:String>
+    <!-- Label_Process_Editor -->
+    <system:String x:Key="label_process_layer_number">Layer</system:String>
+    <system:String x:Key="label_process_material">Material</system:String>
+    <system:String x:Key="label_process_thickness">Thickness</system:String>
+    <system:String x:Key="label_process_tooling">Tooling</system:String>
+    <system:String x:Key="label_process_method">Method</system:String>
+    <system:String x:Key="label_process_thickness_tolerance">Tolerance</system:String>
+    <system:String x:Key="label_process_monitor">Monitor</system:String>
+    <system:String x:Key="label_process_crucible">Crucible</system:String>
+    <system:String x:Key="label_process_soak_number">Soak No.</system:String>
+    <system:String x:Key="label_process_gas_method">Gas Method</system:String>
+    <system:String x:Key="label_process_vacuum_flow">Vacuum/Flow</system:String>
+    <system:String x:Key="label_process_vacuum_wait">Vacuum Wait</system:String>
+    <system:String x:Key="label_process_deposit_time_max">Max Time</system:String>
+    <system:String x:Key="label_process_ionsrc_number">IonSrc No.</system:String>
+    <!-- Label_EGun_Editor -->
+    <system:String x:Key="label_egun_number">EGun</system:String>
+    <system:String x:Key="label_egun_tr1">TR1</system:String>
+    <system:String x:Key="label_egun_ts1">TS1</system:String>
+    <system:String x:Key="label_egun_tr2">TR2</system:String>
+    <system:String x:Key="label_egun_ts2">TS2</system:String>
+    <system:String x:Key="label_egun_tr3">TR3</system:String>
+    <system:String x:Key="label_egun_ts3">TS3</system:String>
+    <system:String x:Key="label_egun_pw1">PW1</system:String>
+    <system:String x:Key="label_egun_pw2">PW2</system:String>
+    <system:String x:Key="label_egun_pw3">PW3</system:String>
+    <system:String x:Key="label_egun_sw1">SW1</system:String>
+    <system:String x:Key="label_egun_sw2">SW2</system:String>
+    <system:String x:Key="label_egun_sw3">SW3</system:String>
+    <system:String x:Key="label_egun_shutter_number">Shutter</system:String>
+    <system:String x:Key="label_egun_masker">Masker</system:String>
+    <system:String x:Key="label_egun_rate">Rate</system:String>
+    <system:String x:Key="label_egun_density">Density</system:String>
+    <system:String x:Key="label_egun_zfactor">ZFactor</system:String>
+    <!-- Label_IonSrc_Editor -->
+    <system:String x:Key="label_ionsrc_program">Group No.</system:String>
+    <system:String x:Key="label_ionsrc_number">IonSrc</system:String>
+    <system:String x:Key="label_ionsrc_name">Name</system:String>
+    <system:String x:Key="label_ionsrc_gas1">Gas1 Ar</system:String>
+    <system:String x:Key="label_ionsrc_gas2">Gas2 O2</system:String>
+    <system:String x:Key="label_ionsrc_emission_current">Emi Amps</system:String>
+    <system:String x:Key="label_ionsrc_neutralizer_current">Neut Amps</system:String>
+    <system:String x:Key="label_ionsrc_anode_voltage" xml:space="preserve">Anode Volts</system:String>
+    <system:String x:Key="label_ionsrc_anode_current" xml:space="preserve">Anode Amps</system:String>
+    <system:String x:Key="label_ionsrc_discharge_voltage">Dis Volts</system:String>
+    <system:String x:Key="label_ionsrc_discharge_current">Dis Amps</system:String>
+    <system:String x:Key="label_ionsrc_adjust_time">Adjust Time</system:String>
+    <system:String x:Key="label_ionsrc_master_channel">Master CH</system:String>
+    <system:String x:Key="label_ionsrc_shutter_number">Shutter</system:String>
+    <system:String x:Key="label_ionsrc_beam_off">Beam Off</system:String>
+    <system:String x:Key="label_ionsrc_pre_deposit_advance"  xml:space="preserve">Predeposit in advance</system:String>
+    <system:String x:Key="label_ionsrc_post_deposit_delay" xml:space="preserve">Post deposit delay</system:String>
+    <system:String x:Key="label_bias_voltage">IAD2.0 V</system:String>
+    <!-- Label_Test -->
+    <system:String x:Key="label_test_command">Command</system:String>
+    <system:String x:Key="label_test_value">Value</system:String>
+    <system:String x:Key="label_test_power">Power: </system:String>
+    <system:String x:Key="label_test_time">Time: </system:String>
+    <!-- Label_Xtal_Test -->
+    <system:String x:Key="label_test_thickness_sp">Final Thickness: </system:String>
+    <system:String x:Key="label_test_tooling">Tooling: </system:String>
+    <system:String x:Key="label_test_density">Density: </system:String>
+    <system:String x:Key="label_test_zratio">Z-Ratio: </system:String>
+    <system:String x:Key="label_test_thickness_pv">Current Thickness: </system:String>
+    <system:String x:Key="label_test_rate_pv">Current Rate: </system:String>
+    <system:String x:Key="label_test_life">Life: </system:String>
+    <system:String x:Key="label_test_frequency">Frequency: </system:String>
+    <!-- Label_IonSrc_Test -->
+    <system:String x:Key="label_test_master_channel">Master:</system:String>
+    <system:String x:Key="label_test_program">Program:</system:String>
+    <system:String x:Key="label_test_gas1_flow">Gas 1:</system:String>
+    <system:String x:Key="label_test_gas2_flow">Gas 2:</system:String>
+    <system:String x:Key="label_test_discharge_voltage">Dis Volts:</system:String>
+    <system:String x:Key="label_test_discharge_current">Dis Amps:</system:String>
+    <system:String x:Key="label_test_emission_current">Emi Amps:</system:String>
+    <system:String x:Key="label_test_anode_voltage">Anode Volts:</system:String>
+    <system:String x:Key="label_test_anode_current">Anode Amps:</system:String>
+    <system:String x:Key="label_test_neutralizer_current">Neut. Amps:</system:String>
+    <!-- Label_PLC_Test -->
+    <system:String x:Key="label_test_chamber_vacuum">Vacuum: </system:String>
+    <system:String x:Key="label_test_chamber_gas">Gas: </system:String>
+    <system:String x:Key="label_test_crucible_number">Crucible: </system:String>
+    <system:String x:Key="label_test_crystal_number">Crystal: </system:String>
+    <system:String x:Key="label_test_polycold_temp">Polycold Temp: </system:String>
+    <system:String x:Key="label_test_rotate_speed">Rotate Speed: </system:String>
+    <system:String x:Key="label_test_heater_temp">Heater Temp: </system:String>
+    <system:String x:Key="label_test_pump_time">Pump Time: </system:String>
+    <!-- Label_Others -->
+    <system:String x:Key="label_group_vacuum">Vacuum</system:String>
+    <system:String x:Key="label_group_pump_time">Pump Time</system:String>
+    <system:String x:Key="label_group_heater_temp">Heater</system:String>
+    <system:String x:Key="label_start_vacuum">Start Vacuum:</system:String>
+    <system:String x:Key="label_vacuum_wait">Vacuum Wait:</system:String>
+    <system:String x:Key="label_time_setpoint">Time Set:</system:String>
+    <system:String x:Key="label_current_time">Current Time:</system:String>
+    <system:String x:Key="label_remain_time">Remain Time:</system:String>
+    <system:String x:Key="label_xtal_life_setpoint">Min Life:</system:String>
+    <system:String x:Key="label_count_down">Count Down:</system:String>
+    <system:String x:Key="label_start_layer">Start Layer:</system:String>
+    <system:String x:Key="label_remain_thickness">Remain Thickness:</system:String>
+    <system:String x:Key="label_zero_thickness">Zero Thickness</system:String>
+    <system:String x:Key="label_soak_phase">Phase:</system:String>
+    <system:String x:Key="label_soak_power">Power:</system:String>
+    <system:String x:Key="label_soak_remain_time">Time:</system:String>
+    <system:String x:Key="label_soak_sweep">Sweep:</system:String>
+    <system:String x:Key="label_gas1_flow">Ar Flow:</system:String>
+    <system:String x:Key="label_gas2_flow">O2 Flow:</system:String>
+    <system:String x:Key="label_neutralizer_current">Neut. Amps:</system:String>
+    <system:String x:Key="label_emission_current">Emission Current:</system:String>
+    <system:String x:Key="label_anode_voltage">Anode Volts:</system:String>
+    <system:String x:Key="label_anode_current">Anode Amps:</system:String>
+    <system:String x:Key="label_discharge_voltage">Discharge Voltage:</system:String>
+    <system:String x:Key="label_discharge_current">Discharge Current:</system:String>
+    <system:String x:Key="label_adjust_time">Adjust Time:</system:String>
+    <system:String x:Key="label_vent_mode">Vent Mode:</system:String>
+    <system:String x:Key="label_final_thickness">Final Thickness:</system:String>
+    <system:String x:Key="label_password_old">Old Password:</system:String>
+    <system:String x:Key="label_password_new">New Password:</system:String>
+    <system:String x:Key="label_password_confirm">Retype Password:</system:String>
+    <system:String x:Key="label_password_input">Password:</system:String>
+    <system:String x:Key="label_finish_normal">Deposit Finish</system:String>
+    <system:String x:Key="label_finish_abnormal">Deposit Abort</system:String>
+    <system:String x:Key="label_ionsrc_delay">IonSrc Delay:</system:String>
+    <system:String x:Key="label_give_up">Deposit is ending... Please hold.</system:String>
+    <system:String x:Key="label_unit_minute">minute</system:String>
+    <!-- Device -->
+    <system:String x:Key="device_plc">PLC</system:String>
+    <system:String x:Key="device_xtal">Xtal</system:String>
+    <system:String x:Key="device_ionsrc">IonSrc</system:String>
+    <!-- State -->
+    <system:String x:Key="state_plc_close">PLC Close</system:String>
+    <system:String x:Key="state_plc_ready">PLC Ready</system:String>
+    <system:String x:Key="state_plc_pumping">PLC Pumping</system:String>
+    <system:String x:Key="state_plc_idle">PLC Idle</system:String>
+    <system:String x:Key="state_plc_deposit">PLC Deposit</system:String>
+    <system:String x:Key="state_plc_venting">PLC Venting</system:String>
+    <system:String x:Key="state_xtal_close">Xtal Close</system:String>
+    <system:String x:Key="state_xtal_ready">Xtal Ready</system:String>
+    <system:String x:Key="state_xtal_idle">Xtal Idle</system:String>
+    <system:String x:Key="state_xtal_deposit">Xtal Deposit</system:String>
+    <system:String x:Key="state_ionsrc_close">IonSrc Close</system:String>
+    <system:String x:Key="state_ionsrc_ready">IonSrc Ready</system:String>
+    <system:String x:Key="state_ionsrc_beam_on">IonSrc Beam On</system:String>
+    <system:String x:Key="state_process_initial">Process Initial</system:String>
+    <system:String x:Key="state_process_ready">Process Ready</system:String>
+    <system:String x:Key="state_process_pre_deposit">Process PreDeposit</system:String>
+    <system:String x:Key="state_process_deposit">Process Deposit</system:String>
+    <system:String x:Key="state_process_post_deposit">Process PostDeposit</system:String>
+    <system:String x:Key="state_process_idle">Process Idle</system:String>
+    <system:String x:Key="state_process_paused">Process Paused</system:String>
+    <!-- Action -->
+    <system:String x:Key="action_initial">Initial</system:String>
+    <system:String x:Key="action_check_pump_time">Check Pump Time</system:String>
+    <system:String x:Key="action_check_vacuum">Check Vacuum</system:String>
+    <system:String x:Key="action_open_o2_valve">Open O2 Valve</system:String>
+    <system:String x:Key="action_egun_power_on">Power On EGun</system:String>
+    <system:String x:Key="action_control_crucible">Control Crucible</system:String>
+    <system:String x:Key="action_control_masker">Control Masker</system:String>
+    <system:String x:Key="action_o2_presend">Send O2 Flow</system:String>
+    <system:String x:Key="action_check_environment">Check Environment</system:String>
+    <system:String x:Key="action_control_gas">Control Gas</system:String>
+    <system:String x:Key="action_check_crucible">Check Crucible</system:String>
+    <system:String x:Key="action_control_egun">Control EGun</system:String>
+    <system:String x:Key="action_control_xtal">Control Xtal</system:String>
+    <system:String x:Key="action_control_ionsrc">Control IonSrc</system:String>
+    <system:String x:Key="action_open_shutter">Open Shutter</system:String>
+    <system:String x:Key="action_in_deposit">In Deposit</system:String>
+    <system:String x:Key="action_close_shutter">Close Shutter</system:String>
+    <system:String x:Key="action_egun_zero_power">Zero EGun Power</system:String>
+    <system:String x:Key="action_ionsrc_beam_off">IonSrc Beam Off</system:String>
+    <system:String x:Key="action_o2_zero_flow">Zero O2 Flow</system:String>
+    <system:String x:Key="action_finish_layer">Finish Current Layer</system:String>
+    <system:String x:Key="action_finish_all_layer">Finish All Layer</system:String>
+    <system:String x:Key="action_close_o2_valve">Close O2 Valve</system:String>
+    <system:String x:Key="action_close_ionsrc">Close IonSrc</system:String>
+    <system:String x:Key="action_close_egun">Close EGun</system:String>
+    <system:String x:Key="action_final">Final</system:String>
+    <!-- Log -->
+    <system:String x:Key="log_process_file">File Name:</system:String>
+    <system:String x:Key="log_start_time">Start Time:</system:String>
+    <system:String x:Key="log_end_time">End Time:</system:String>
+    <system:String x:Key="log_start_vacuum">Start Vacuum:</system:String>
+    <system:String x:Key="log_current_vacuum">Current Vacuum:</system:String>
+    <system:String x:Key="log_pump_time">Pump Time:</system:String>
+    <system:String x:Key="log_total_ratio">Total Ratio:</system:String>
+    <system:String x:Key="log_chamber_temp">Temperature:</system:String>
+    <system:String x:Key="log_layer_number">Layer No:</system:String>
+    <system:String x:Key="log_method">Method:</system:String>
+    <system:String x:Key="log_tooling">Tooling:</system:String>
+    <system:String x:Key="log_thickness_tolerance">Tolerance:</system:String>
+    <system:String x:Key="log_thickness_setpoint">Thickness SP:</system:String>
+    <system:String x:Key="log_rate_setpoint">Rate SP:</system:String>
+    <system:String x:Key="log_power_setpoint">Power SP:</system:String>
+    <system:String x:Key="log_crucible_position">Crucible:</system:String>
+    <system:String x:Key="log_rotate_speed">Rotate Speed:</system:String>
+    <system:String x:Key="log_xtal_life">Xtal Life:</system:String>
+    <system:String x:Key="log_polycold_temp">Polycold Temp:</system:String>
+    <system:String x:Key="log_manual_change_layer">Manual change layer.</system:String>
+    <system:String x:Key="log_deposit_stopped">Deposit stopped.</system:String>
+    <system:String x:Key="log_deposit_stopped_time">Stopped Time:</system:String>
+    <system:String x:Key="log_deposit_finished">Deposit finished.</system:String>
+    <system:String x:Key="log_deposit_total_time">Total Time:</system:String>
+    <system:String x:Key="log_read_layer">Layer No:</system:String>
+    <system:String x:Key="log_info_change_display_language">Please restart program to change the display language.</system:String>
+    <!-- Info -->
+    <system:String x:Key="info_choose_process_file">Choose process file.</system:String>
+    <system:String x:Key="info_material_name_empty">Material name is empty.</system:String>
+    <system:String x:Key="info_material_name_repeat">Material name already exists.</system:String>
+    <system:String x:Key="info_save_data_success">Data saved.</system:String>
+    <system:String x:Key="info_save_data_fail">Failed to save data.</system:String>
+    <system:String x:Key="info_material_input_error">Material name invalid.</system:String>
+    <system:String x:Key="info_method_input_error">Method name invalid.</system:String>
+    <system:String x:Key="info_layer_number_input_error">Layer No invalid.</system:String>
+    <system:String x:Key="info_thickness_input_error">Thickness invalid.</system:String>
+    <system:String x:Key="info_change_crystal">Change crystal.</system:String>
+    <system:String x:Key="info_change_display_language">Please restart program to change the display language.</system:String>
+    <system:String x:Key="info_password_incorrect">Incorrect password</system:String>
+    <system:String x:Key="info_password_empty">Please enter new password</system:String>
+    <system:String x:Key="info_exit_confirm">Deposit has not finished, continue to exit?</system:String>
+    <system:String x:Key="info_prompt_save_config">Contents have been changed, wanna save?</system:String>
+    <system:String x:Key="info_prompt_save_before_exit">Save before exit?</system:String>
+    <system:String x:Key="info_data_format_error">Data format error</system:String>
+    <system:String x:Key="info_skip_confirm">Skip current step?</system:String>
+    <!-- Error -->
+    <system:String x:Key="error_exceed_max_deposit_time">Exceed max deposit time.</system:String>
+    <system:String x:Key="error_egun_shutter_not_open">EGun shutter not open.</system:String>
+    <system:String x:Key="error_egun_shutter_not_closed">EGun shutter not closed.</system:String>
+    <system:String x:Key="error_boat_shutter_not_open">Boat shutter not open.</system:String>
+    <system:String x:Key="error_boat_shutter_not_closed">Boat shutter not closed.</system:String>
+    <system:String x:Key="error_ionsrc_shutter_not_open">IonSrc shutter not open.</system:String>
+    <system:String x:Key="error_ionsrc_shutter_not_closed">IonSrc shutter not closed.</system:String>
+    <system:String x:Key="error_crystal_fail">Crystal failed.</system:String>
+    <system:String x:Key="error_exceed_max_power">Exceed max power.</system:String>
+    <system:String x:Key="error_ionsrc_fail">IonSrc failed.</system:String>
+    <system:String x:Key="error_deposit_rate_abnormal">Deposit rate abnormal.</system:String>
+    <system:String x:Key="error_rotate_speed_abnormal">Rotate speed abnormal.</system:String>
+    <system:String x:Key="error_polycold_temp_abnormal">Polycold temperature abnormal.</system:String>
+    <system:String x:Key="error_chamber_temp_abnormal">Chamber temperature abnormal.</system:String>
+    <system:String x:Key="error_chamber_gas_abnormal">Chamber gas abnoraml.</system:String>
+    <system:String x:Key="error_egun_fail">EGun failed.</system:String>
+    <system:String x:Key="error_plc_alarm">PLC alarm.</system:String>
+    <system:String x:Key="error_ionsrc_adjust_time">IonSrc adjust time too long.</system:String>
+    <system:String x:Key="error_deposit_thick_zero">Deposit thick not zero.</system:String>
+    <system:String x:Key="error_predeposit_thick_abnormal">Predeposit thickness abnormal.</system:String>
+    <system:String x:Key="error_deposit_thick_abnormal">Deposit thickness abnormal</system:String>
+    <system:String x:Key="error_crucible_position">Crucible not at position.</system:String>
+    <system:String x:Key="error_plc_connect">PLC failed to connect.</system:String>
+    <system:String x:Key="error_xtal_connect">Xtal controller failed to connect.</system:String>
+    <system:String x:Key="error_ionsrc_connect">IonSrc controller  failed to connect.</system:String>
+    <system:String x:Key="error_plc_disconnect">PLC disconnected.</system:String>
+    <system:String x:Key="error_egun_power_zero">Egun power not zero.</system:String>
+    <system:String x:Key="error_bias_abnormal">Error_IAD2.0_abnormal.</system:String>
+    <!-- Button_Pumping_Curve -->
+    <system:String x:Key="button_pumping_curve_import">Import(.txt)</system:String>
+    <system:String x:Key="button_pumping_curve_clear">Clear</system:String>
+    <system:String x:Key="button_pumping_curve_start">Start</system:String>
+    <system:String x:Key="button_pumping_curve_save">Save</system:String>
+    <!-- Lable_Pumping_Curve -->
+    <system:String x:Key="plot_label_pumping_curve">Pumping Curve</system:String>
+    <system:String x:Key="plot_yaxis_vacuum">Vacuum(torr)</system:String>
+    <system:String x:Key="plot_target_pumping_curve">Target Pressure</system:String>
+    <system:String x:Key="plot_current_pumping_curve">Current Pressure</system:String>
+
+    <x:ArrayExtension x:Key="list_layer_method" Type="system:String">
+        <system:String>SOAK</system:String>
+        <system:String>CLEAN</system:String>
+        <system:String>XTL</system:String>
+        <system:String>TIME</system:String>
+        <system:String>S1BOAT</system:String>
+        <system:String>S2BOAT</system:String>
+        <system:String>S3BOAT</system:String>
+        <system:String>S4BOAT</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_egun" Type="system:String">
+        <system:String>EGun1</system:String>
+        <system:String>EGun2</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_boat" Type="system:String">
+        <system:String>S1BOAT</system:String>
+        <system:String>S2BOAT</system:String>
+        <system:String>S3BOAT</system:String>
+        <system:String>S4BOAT</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_deposit_source" Type="system:String">
+        <system:String>EGun1</system:String>
+        <system:String>EGun2</system:String>
+        <system:String>S1BOAT</system:String>
+        <system:String>S2BOAT</system:String>
+        <system:String>S3BOAT</system:String>
+        <system:String>S4BOAT</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_control_mode" Type="system:String">
+        <system:String>Auto</system:String>
+        <system:String>Manual</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_baud_rate" Type="system:String">
+        <system:String>9600</system:String>
+        <system:String>19200</system:String>
+        <system:String>38400</system:String>
+        <system:String>115200</system:String>
+    </x:ArrayExtension>
+    <x:ArrayExtension x:Key="list_log_column" Type="system:String">
+        <system:String>Time</system:String>
+        <system:String>Thick</system:String>
+        <system:String>Rate</system:String>
+        <system:String>Vacuum</system:String>
+        <system:String>Gas</system:String>
+        <system:String>Power</system:String>
+        <system:String>Temp</system:String>
+        <system:String>Ar</system:String>
+        <system:String>O2</system:String>
+        <system:String>Ano.V</system:String>
+        <system:String>Ano.I</system:String>
+        <system:String>Fil.I</system:String>
+        <system:String>EmiCur</system:String>
+        <system:String>Neu.I</system:String>
+        <system:String>X.Life</system:String>
+    </x:ArrayExtension>
+
+    <!-- 20251126 added: ContinueDialog -->
+    <system:String x:Key="title_continue_dialog">Process Stopped Abnormally</system:String>
+    <system:String x:Key="label_continue_process">Continue Process?</system:String>
+    <system:String x:Key="label_layer_colon">Layer: </system:String>
+    <system:String x:Key="label_remain_thickness_colon">Remaining Thickness: </system:String>
+    <system:String x:Key="button_yes">Yes</system:String>
+    <system:String x:Key="button_no">No</system:String>
+
+    <!-- XtalDetection -->
+    <system:String x:Key="menu_test_xtal_detection">Xtal Detection</system:String>
+    <system:String x:Key="title_xtal_detection">Crystal Detection</system:String>
+    <system:String x:Key="label_detection_settings">Detection Settings</system:String>
+    <system:String x:Key="label_start_position">Start Position: </system:String>
+    <system:String x:Key="label_wait_time">Wait Time (sec): </system:String>
+    <system:String x:Key="label_measure_time">Measure Time (sec): </system:String>
+    <system:String x:Key="button_start_detection">Start Detection</system:String>
+    <system:String x:Key="button_stop_detection">Stop</system:String>
+    <system:String x:Key="label_detection_results">Detection Results</system:String>
+    <system:String x:Key="label_mean_freq">Freq</system:String>
+    <system:String x:Key="label_deviation_rate">Dev</system:String>
+    <system:String x:Key="label_result">Status</system:String>
+    <system:String x:Key="label_status_normal">Normal</system:String>
+    <system:String x:Key="label_status_abnormal">Abnormal</system:String>
+    <system:String x:Key="label_overall_mean">Baseline: </system:String>
+    <system:String x:Key="label_overall_stddev">Std Dev: </system:String>
+    <system:String x:Key="label_overall_cv">CV: </system:String>
+    <system:String x:Key="label_measuring_crystal">Measuring Crystal </system:String>
+    <system:String x:Key="label_switching_to">Switching to Crystal </system:String>
+    <system:String x:Key="label_waiting">Waiting </system:String>
+    <system:String x:Key="label_detection_started">Detection Started</system:String>
+    <system:String x:Key="label_detection_complete">Detection Complete</system:String>
+    <system:String x:Key="label_ready">Ready</system:String>
+    <system:String x:Key="label_current_freq">Current Frequency: </system:String>
+    <system:String x:Key="label_connect_failed">Device Connection Failed</system:String>
+    <system:String x:Key="label_invalid_position">Position must be 1-6</system:String>
+    <system:String x:Key="label_invalid_wait_time">Wait time: 1-120 sec</system:String>
+    <system:String x:Key="label_invalid_measure_time">Measure time: 1-120 sec</system:String>
+    <system:String x:Key="label_xtal_not_connected">Xtal Not Connected</system:String>
+    <system:String x:Key="label_plc_not_connected">PLC Not Connected</system:String>
+    <system:String x:Key="label_simulation_mode">Simulation Mode</system:String>
+    <system:String x:Key="label_status_measuring">Measuring</system:String>
+    <system:String x:Key="label_status_done">Done</system:String>
+    <system:String x:Key="label_measuring_short">Measuring</system:String>
+    <system:String x:Key="label_waiting_short">Positioning</system:String>
+    <system:String x:Key="label_all_normal">All Normal</system:String>
+    <system:String x:Key="label_normal_prefix">Normal </system:String>
+    <system:String x:Key="label_abnormal_prefix">Abnormal </system:String>
+    <system:String x:Key="label_count_suffix"> pcs</system:String>
+    <system:String x:Key="label_crystal_prefix">Crystal </system:String>
+    <system:String x:Key="label_abnormal_suggest_replace"> abnormal, suggest replacement</system:String>
+
+</ResourceDictionary>

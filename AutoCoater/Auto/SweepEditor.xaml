@@ -1,0 +1,219 @@
+﻿<Window x:Class="Auto.SweepEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Auto"
+        mc:Ignorable="d"
+        Title="SweepEditor"
+        MinWidth="800" MinHeight="750"
+        MaxWidth="1600" MaxHeight="1000"
+        Style="{StaticResource FixedWindowStyle}"
+        ResizeMode="CanResize"
+        Closed="Window_Closed" Closing="Window_Closing"
+        SizeToContent="WidthAndHeight"
+        WindowStartupLocation="Manual"
+        Left="10" Top="10">
+
+    <DockPanel Name="MainLayout" HorizontalAlignment="Left" VerticalAlignment="Top">
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Height="45" Background="WhiteSmoke">
+            <Button Name="btnSaveFile" ToolTip="{StaticResource toolbar_save}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnSaveFile_Click">
+                <Image Source="/resources/images/Save_32x.png" Style="{StaticResource ToolBarImageStyle}" />
+            </Button>
+            <Separator Style="{StaticResource {x:Static ToolBar.SeparatorStyleKey}}" />
+            <Button Name="btnInsert" ToolTip="{StaticResource toolbar_insert}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnInsert_Click">
+                <Image Source="/resources/images/AddRow_32x.png" Style="{StaticResource ToolBarImageStyle}" />
+            </Button>
+            <Button Name="btnDelete" ToolTip="{StaticResource toolbar_delete}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnDelete_Click">
+                <Image Source="/resources/images/RemoveRow_32x.png" Style="{StaticResource ToolBarImageStyle}" />
+            </Button>
+            <Button Name="btnMoveUp" ToolTip="{StaticResource toolbar_move_up}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnMoveUp_Click">
+                <Image Source="/resources/images/UpLoad_32x.png" Style="{StaticResource ToolBarImageStyle}" />
+            </Button>
+            <Button Name="btnMoveDown" ToolTip="{StaticResource toolbar_move_down}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnMoveDown_Click">
+                <Image Source="/resources/images/DownLoad_32x.png" Style="{StaticResource ToolBarImageStyle}" />
+            </Button>
+            <Separator Style="{StaticResource {x:Static ToolBar.SeparatorStyleKey}}" />
+            <!--<Button Name="btnCopy" ToolTip="{StaticResource toolbar_copy_row}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnCopy_Click">
+                <Image Style="{StaticResource ToolBarImageStyle}" Source="/resources/images/Copy_32x.png" />
+            </Button>
+            <Button Name="btnPaste" ToolTip="{StaticResource toolbar_paste_row}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnPaste_Click">
+                <Image Style="{StaticResource ToolBarImageStyle}" Source="/resources/images/Paste_32x.png" />
+            </Button>-->
+            <!--<Button Name="btnRefresh" ToolTip="{StaticResource toolbar_refresh}" Style="{StaticResource ToolBarButtonStyle}"
+                    Click="btnRefresh_Click">
+                <Image Style="{StaticResource ToolBarImageStyle}" Source="/resources/images/Refresh_32x.png" />
+            </Button>-->
+            <Separator Style="{StaticResource {x:Static ToolBar.SeparatorStyleKey}}" />
+
+            <Button Name="btnExit" Height="0" Width="0" />
+        </StackPanel>
+
+        <Grid Name="HeaderLayout" DockPanel.Dock="Top" Width="450" Margin="5,5,5,5" HorizontalAlignment="Left">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="35" />
+                <RowDefinition Height="35" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Label Name="lblDataFileName" Grid.Row="0" Grid.Column="0" Content="{StaticResource label_editor_file_name}" />
+            <Label Name="lblTotalRows" Grid.Row="1" Grid.Column="0" Content="{StaticResource label_editor_total_rows}" />
+        </Grid>
+
+        <!-- 右側掃描預覽和控制區域 -->
+        <Grid DockPanel.Dock="Right" MinHeight="500" MaxHeight="800"
+              MinWidth="500" MaxWidth="800" Margin="10,10,10,10" Height="598">
+            <!-- 預覽圖和控制項 -->
+            <Grid HorizontalAlignment="Left" Margin="10,0,0,0" VerticalAlignment="Top" Height="608.2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="248*"/>
+                    <ColumnDefinition Width="313*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" MaxHeight="500" />
+                    <!-- 預覽圖區域，與實際內容高度匹配 -->
+                    <RowDefinition Height="Auto" MaxHeight="90" />
+                    <RowDefinition Height="53.6"/>
+                    <!-- 參數區域，增加高度提高可讀性 -->
+                    <RowDefinition Height="Auto" MaxHeight="60" MinHeight="85.6" />
+                    <RowDefinition Height="Auto" MinHeight="0"/>
+                    <!-- 按鈕區域，增加高度改善操作體驗 -->
+                </Grid.RowDefinitions>
+
+                <!-- 預覽圖區域 (Grid.Row="0") -->
+                <Border BorderThickness="5" BorderBrush="LightGray" VerticalAlignment="Center" Padding="5,5,5,5" Grid.ColumnSpan="2" Height="469" Margin="0,0,69,0">
+                    <Canvas x:Name="SweepDrawBox" Background="WhiteSmoke" Margin="5,5,5,5" Width="440" Height="440"
+                            MouseWheel="SweepDrawBox_MouseWheel" MouseMove="SweepDrawBox_MouseMove" MouseLeave="SweepDrawBox_MouseLeave"
+                            MouseDown="SweepDrawBox_MouseDown">
+                        <!-- 移除 RenderTransform 變形，保持座標系統一致 -->
+                        <!-- 坩堝邊界圓形 -->
+                        <Ellipse Canvas.Top="22" Canvas.Left="22" Height="396" Width="396"
+                                 Stroke="Orange" StrokeThickness="5" HorizontalAlignment="Left" VerticalAlignment="Center" />
+                        <!-- 坩堝中心線 -->
+                        <Line X1="220" X2="220" Y1="0" Y2="440" Stroke="Gray" StrokeThickness="2" />
+                        <Line X1="0" X2="440" Y1="220" Y2="220" Stroke="Gray" StrokeThickness="2" />
+                        <!-- 坩堝標籤 -->
+                        <Label Canvas.Top="0" Canvas.Left="235" Content="X-" FontSize="12" VerticalAlignment="Center" HorizontalAlignment="Right" />
+                        <Label Canvas.Top="415" Canvas.Left="240" Content="X+" FontSize="12" />
+                        <Label Canvas.Top="240" Canvas.Left="0" Content="Y-" FontSize="12" />
+                        <Label Canvas.Top="240" Canvas.Left="415" Content="Y+" FontSize="12" />
+
+                        <!-- 坩堝邊界座標顯示 - 調整位置以適應放大80%的圓形 -->
+                        <!-- 上方 (X軸正向) -->
+                        <TextBlock x:Name="txtBoundaryTop" Canvas.Left="178" Canvas.Top="2"
+               FontSize="11" Foreground="DarkOrange" FontWeight="Bold"
+               TextAlignment="Center" Width="40" Canvas.ZIndex="100" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+                        <!-- 下方 (X軸負向) -->
+                        <TextBlock x:Name="txtBoundaryBottom" Canvas.Left="177" Canvas.Top="425"
+           FontSize="11" Foreground="DarkOrange" FontWeight="Bold"
+           TextAlignment="Center" Width="40" Canvas.ZIndex="100" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+                        <!-- 左方 (Y軸負向) -->
+                        <TextBlock x:Name="txtBoundaryLeft" Canvas.Top="203"
+           FontSize="11" Foreground="DarkOrange" FontWeight="Bold"
+           TextAlignment="Right" Width="34" Canvas.ZIndex="100" HorizontalAlignment="Left" VerticalAlignment="Center" Canvas.Left="-14"/>
+                        <!-- 右方 (Y軸正向) -->
+                        <TextBlock x:Name="txtBoundaryRight" Canvas.Left="420" Canvas.Top="203"
+           FontSize="11" Foreground="DarkOrange" FontWeight="Bold"
+           TextAlignment="Left" Width="35" Canvas.ZIndex="100" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+
+                        <!-- 即時座標顯示 -->
+                        <TextBlock x:Name="mouseCoordinates" Canvas.Left="10" Canvas.Top="10"
+                                   Background="LightGray" Padding="5,2" FontSize="10"
+                                   Text="X: 0.0, Y: 0.0" Visibility="Collapsed" Canvas.ZIndex="100"/>
+
+                        <!-- 動態掃描橢圓將在程式碼中添加 -->
+                    </Canvas>
+                </Border>
+
+                <!-- 參數區域 (Grid.Row="1") -->
+                <StackPanel Grid.Row="2" Margin="10,0,0,0" HorizontalAlignment="Left" Height="32" VerticalAlignment="Center" Grid.ColumnSpan="2" Width="551">
+
+                    <Grid Margin="5,5,5,5" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <!-- 所有參數在同一行：XP、XS、YP、YS、R、T、N -->
+                        <TextBlock Grid.Row="0" Grid.Column="0" Text="XP：" Margin="0,3,5,0" FontSize="14" />
+                        <TextBlock Grid.Row="0" Grid.Column="1" x:Name="txtXP" Margin="0,3,10,0" FontSize="14" Width="35" />
+                        <TextBlock Grid.Row="0" Grid.Column="2" Text="XS：" Margin="0,3,5,0" FontSize="14" />
+                        <TextBlock Grid.Row="0" Grid.Column="3" x:Name="txtXS" Margin="0,3,10,0" FontSize="14" Width="35" />
+                        <TextBlock Grid.Row="0" Grid.Column="4" Text="YP：" Margin="0,3, 5,0" FontSize="14" />
+                        <TextBlock Grid.Row="0" Grid.Column="5" x:Name="txtYP" Margin="0,3,10,0" FontSize="14" Width="35" />
+                        <TextBlock Grid.Row="0" Grid.Column="6" Text="YS：" Margin="0,3,5,0" FontSize="14" />
+                        <TextBlock Grid.Row="0" Grid.Column="7" x:Name="txtYS" Margin="0,3,10,0" FontSize="14" Width="35" />
+                        <TextBlock Grid.Row="0" Grid.Column="8" Text="R ：" Margin="0,3,5,0" FontSize="14" />
+                        <TextBlock Grid.Row="0" Grid.Column="9" x:Name="txtR" Margin="0,3,10,0" FontSize="14" Width="35" />
+                        <TextBlock Grid.Row="0" Grid.Column="10" Text="T ：" Margin="0,3,5,0" FontSize="14" />
+                        <TextBlock Grid.Row="0" Grid.Column="11" x:Name="txtT" Margin="0,3,10,0" FontSize="14" Width="35" />
+                        <TextBlock Grid.Row="0" Grid.Column="12" Text="N ：" Margin="0,3,5,0" FontSize="14" />
+                        <TextBlock Grid.Row="0" Grid.Column="13" x:Name="txtN" Margin="0,3,0,0" FontSize="14" Width="35" />
+                    </Grid>
+
+                </StackPanel>
+
+
+                <!-- 按鈕區域 (Grid.Row="2") -->
+                <StackPanel Grid.Row="3" Margin="10,10,0,10" HorizontalAlignment="Left" Width="529" Grid.ColumnSpan="2">
+                    <!-- 控制按鈕 -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                        <ComboBox x:Name="cbbSweepSelection" Width="90" Margin="5,5,5,5"
+                                  FontSize="14" Height="24" VerticalAlignment="Center" />
+                        <Button x:Name="btnStartPreview" ToolTip="開始/暫停" Style="{StaticResource ToolBarButtonStyle}"
+                                Click="btnStartPreview_Click" Margin="5,5,5,5"
+                                FontSize="12" FontWeight="Normal" Width="90" Height="24"
+                                Content="開始預覽" VerticalAlignment="Center"/>
+                        <!-- btnStopPreview 已移除 -->
+                        <Button x:Name="btnClearTrail" ToolTip="清除軌跡" Style="{StaticResource ToolBarButtonStyle}"
+                                Click="btnClearTrail_Click" Margin="5,5,5,5"
+                                FontSize="12" FontWeight="Bold" Width="30" Height="24"
+                                Content="清除" VerticalAlignment="Center"/>
+                        <!-- 透明度控制（已隱藏，固定為0.7） -->
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,5" HorizontalAlignment="Center" Visibility="Collapsed">
+                            <TextBlock Text="掃描透明度：" VerticalAlignment="Center" Margin="5,5,5,5" FontSize="14"/>
+                            <Slider x:Name="sweepOpacitySlider" Width="100" Minimum="0.1" Maximum="1.0"
+               Value="0.7" TickFrequency="0.1" IsSnapToTickEnabled="True"
+               ValueChanged="SweepOpacitySlider_ValueChanged" VerticalAlignment="Center"/>
+                            <TextBlock x:Name="sweepOpacityValue" Text="0.7" Margin="5,5,5,5"
+                  VerticalAlignment="Center" Width="30" FontSize="11"/>
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+
+            </Grid>
+        </Grid>
+
+        <!-- DataGrid 填充左側剩餘空間 -->
+        <DataGrid Name="ContentLayout" CanUserAddRows="False" CanUserDeleteRows="False"
+                  CanUserResizeRows="False" CanUserSortColumns="False"
+                  LoadingRow="ContentLayout_LoadingRow"
+                  VerticalScrollBarVisibility="Visible"
+                  HorizontalScrollBarVisibility="Auto"
+                  Height="585">
+        </DataGrid>
+    </DockPanel>
+</Window>

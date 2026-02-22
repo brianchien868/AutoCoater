@@ -1,0 +1,412 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+  <string name="info_choose_process_file">請選擇製程檔</string>
+  <string name="menu_file">檔案</string>
+  <string name="menu_file_new">新增製程檔</string>
+  <string name="menu_file_open">開啟製程檔</string>
+  <string name="menu_file_log">開啟記錄圖表</string>
+  <string name="menu_file_port">通訊埠設定</string>
+  <string name="menu_file_close">關閉製程檔</string>
+  <string name="menu_file_exit">結束程式</string>
+  <string name="menu_deposit">鍍膜</string>
+  <string name="menu_deposit_start">開始鍍膜</string>
+  <string name="menu_deposit_restart">補層鍍膜</string>
+  <string name="menu_deposit_skip">下一層</string>
+  <string name="menu_deposit_stop">停止鍍膜</string>
+  <string name="menu_edit">編輯</string>
+  <string name="menu_edit_config">基本設定</string>
+  <string name="menu_edit_process">製程</string>
+  <string name="menu_edit_egun">電子槍</string>
+  <string name="menu_edit_ionsrc">離子源</string>
+  <string name="menu_edit_material">膜材</string>
+  <string name="menu_test">測試</string>
+  <string name="menu_test_xtal">石英膜厚計</string>
+  <string name="menu_test_plc">PLC</string>
+  <string name="menu_test_ionsrc">離子源</string>
+  <string name="title_alarm_dialog">警報</string>
+  <string name="title_check_pump_time">條件檢查</string>
+  <string name="title_check_xtal_life">石英壽命</string>
+  <string name="title_comport_setting">通訊埠設定</string>
+  <string name="title_config_editor">設定編輯</string>
+  <string name="title_deposit_restart">補鍍</string>
+  <string name="title_egun_editor">電子槍編輯</string>
+  <string name="title_egun_power">電子槍功率</string>
+  <string name="title_finish_dialog">鍍膜結束</string>
+  <string name="title_ionsrc_config">離子源調整</string>
+  <string name="title_ionsrc_editor">離子源編輯</string>
+  <string name="title_ionsrc_test">離子源測試</string>
+  <string name="title_log_graph">記錄圖表</string>
+  <string name="title_log_text">記錄檔案</string>
+  <string name="title_main_window">自動鍍膜程式</string>
+  <string name="title_material_editor">膜材編輯</string>
+  <string name="title_plc_test">PLC 測試</string>
+  <string name="title_process_editor">製程編輯</string>
+  <string name="title_vent_dialog">排氣設定</string>
+  <string name="title_xtal_test">膜厚計測試</string>
+  <string name="plot_title_egun_power">電子槍功率</string>
+  <string name="plot_xaxis_time">時間</string>
+  <string name="plot_yaxis_egun_power">功率</string>
+  <string name="plot_subset_egun_power">功率</string>
+  <string name="plot_title_main">膜層資訊</string>
+  <string name="plot_yaxis_deposit_thick">膜厚</string>
+  <string name="plot_yaxis_deposit_rate">速率</string>
+  <string name="plot_yaxis_gas_flow">氧流量</string>
+  <string name="plot_subset_deposit_thick">膜厚</string>
+  <string name="plot_subset_deposit_rate">速率</string>
+  <string name="plot_subset_gas_flow">氧流量</string>
+  <string name="plot_title_sub">環境資訊</string>
+  <string name="plot_yaxis_vacuum">真空度</string>
+  <string name="plot_yaxis_gas1_flow">Ar 流量</string>
+  <string name="plot_yaxis_gas2_flow">O2 流量</string>
+  <string name="plot_yaxis_temp">溫度</string>
+  <string name="plot_subset_vacuum">真空度</string>
+  <string name="plot_subset_gas1_flow">Ar 流量</string>
+  <string name="plot_subset_gas2_flow">O2 流量</string>
+  <string name="plot_subset_temp">溫度</string>
+  <string name="button_ok">確定</string>
+  <string name="button_cancel">取消</string>
+  <string name="button_connect">連線</string>
+  <string name="button_disconnect">中斷</string>
+  <string name="button_start">啟動</string>
+  <string name="button_stop">停止</string>
+  <string name="button_reset">重設</string>
+  <string name="button_skip">省略</string>
+  <string name="button_previous_page">上一頁</string>
+  <string name="button_next_page">下一頁</string>
+  <string name="button_move_up">上移</string>
+  <string name="button_move_down">下移</string>
+  <string name="button_insert">新增</string>
+  <string name="button_add">新增</string>
+  <string name="button_modify">修改</string>
+  <string name="button_delete">刪除</string>
+  <string name="button_open_new">開新檔案</string>
+  <string name="button_open_file">開啟檔案</string>
+  <string name="button_open_exist">開啟舊檔</string>
+  <string name="button_save">儲存檔案</string>
+  <string name="button_save_as">另存新檔</string>
+  <string name="button_prev_layer">上一層</string>
+  <string name="button_next_layer">下一層</string>
+  <string name="button_pause">暫停</string>
+  <string name="button_resume">繼續</string>
+  <string name="button_give_up">放棄</string>
+  <string name="button_send">傳送</string>
+  <string name="button_final_thickness">設定膜厚</string>
+  <string name="button_thickness">現在膜厚</string>
+  <string name="button_rate">速率</string>
+  <string name="button_tooling">比率</string>
+  <string name="button_zratio">Z-Ratio</string>
+  <string name="button_life">壽命</string>
+  <string name="button_density">密度</string>
+  <string name="button_frequency">頻率</string>
+  <string name="button_egun_power_on">電子槍開</string>
+  <string name="button_egun_power_off">電子槍關</string>
+  <string name="button_acc_on">ACC On</string>
+  <string name="button_fil_on">FIL On</string>
+  <string name="button_off">OFF</string>
+  <string name="button_sweep">掃描</string>
+  <string name="button_crucible">坩鍋</string>
+  <string name="button_zero_power">功率歸零</string>
+  <string name="button_set_power">設定功率</string>
+  <string name="button_set_program">Program</string>
+  <string name="button_gas1">Gas 1</string>
+  <string name="button_gas2">Gas 2</string>
+  <string name="button_gas3">Gas 3</string>
+  <string name="button_gas4">Gas 4</string>
+  <string name="button_beam_on">離子源開</string>
+  <string name="button_beam_off">離子源關</string>
+  <string name="button_discharge_voltage">Discharge 電壓</string>
+  <string name="button_discharge_current">Discharge 電流</string>
+  <string name="button_emission_current">Emission 電流</string>
+  <string name="button_increase_power">增加功率</string>
+  <string name="button_decrease_power">減少功率</string>
+  <string name="button_increase_o2">增加氧流量</string>
+  <string name="button_decrease_o2">減少氧流量</string>
+  <string name="button_boat_s1_on">電極1 開</string>
+  <string name="button_boat_s1_off">電極1 關</string>
+  <string name="button_boat_s2_on">電極2 開</string>
+  <string name="button_boat_s2_off">電極2 關</string>
+  <string name="button_boat_s3_on">電極3 開</string>
+  <string name="button_boat_s3_off">電極3 關</string>
+  <string name="button_boat_s4_on">電極4 開</string>
+  <string name="button_boat_s4_off">電極4 關</string>
+  <!-- Main Window -->
+  <string name="label_layer_no">膜層：</string>
+  <string name="label_layer_method">方法：</string>
+  <string name="label_layer_material">膜材：</string>
+  <string name="label_crucible_position">坩鍋：</string>
+  <string name="label_final_thickness">設定膜厚：</string>
+  <string name="label_pump_time">排氣時間：</string>
+  <string name="label_thickness">膜厚：</string>
+  <string name="label_rate">速率：</string>
+  <string name="label_egun_power">功率：</string>
+  <string name="label_egun_time">時間：</string>
+  <string name="label_chamber_gas">氧流量：</string>
+  <string name="label_chamber_vacuum_set">設定真空度：</string>
+  <string name="label_chamber_vacuum">真空度：</string>
+  <string name="label_chamber_temp">溫度：</string>
+  <string name="label_gas1">Ar 流量：</string>
+  <string name="label_gas2">O2 流量：</string>
+  <string name="label_layer_deposit_time">層時間：</string>
+  <string name="label_total_deposit_time">總時間：</string>
+  <string name="label_deposit_source">蒸發源：</string>
+  <string name="label_sweep">掃描：</string>
+  <string name="label_xtal_life">石英壽命：</string>
+  <string name="label_xtal_position">振盪片：</string>
+  <string name="label_rate_set">設定速率：</string>
+  <string name="label_power_set">設定功率：</string>
+  <string name="label_chamber_gas_set">設定氧流量：</string>
+  <string name="label_current_thickness">現在膜厚：</string>
+  <string name="label_current_power">現在功率：</string>
+  <string name="label_current_rate">現在速率：</string>
+  <string name="label_current_chamber_gas">現在氧流量：</string>
+  <string name="label_layer_change_mode">換層模式：</string>
+  <!-- Check Pump Time -->
+  <string name="label_vacuum_set">設定真空：</string>
+  <string name="label_current_vacuum">現在真空：</string>
+  <string name="label_vacuum_wait">等待真空：</string>
+  <string name="label_pumptime_set">設定排氣時間：</string>
+  <string name="label_current_pumptime">現在排氣時間：</string>
+  <string name="label_pumptime_remain">剩餘時間：</string>
+  <string name="label_gas1_flow">Ar 流量：</string>
+  <string name="label_gas2_flow">O2 流量：</string>
+  <string name="label_discharge_current">Discharge 電流：</string>
+  <string name="label_discharge_voltage">Discharge 電壓：</string>
+  <string name="label_emission_current">Emission 電流：</string>
+  <string name="label_adjust_time">調整時間：</string>
+  <string name="label_elapsed_time">經過時間：</string>
+  <string name="label_count_down">倒數：</string>
+  <string name="label_xtal_life_current">石英壽命：</string>
+  <string name="label_xtal_life_min">設定值：</string>
+  <string name="label_filename">檔案名稱：</string>
+  <string name="label_total_data">資料總數：</string>
+  <string name="label_total_ratio">總比率：</string>
+  <!--<string name="label_chamber_temp">桶身溫度：</string>-->
+  <string name="label_total_layers">膜層總數：</string>
+  <string name="label_ionsrc_delay">離子槍延遲：</string>
+  <string name="label_start_layer">起始膜層</string>
+  <string name="label_zero_thickness">膜厚歸零</string>
+  <string name="label_remain_thickness">剩餘膜厚</string>
+  <string name="label_material_count">資料總數：</string>
+  <string name="label_material_name">膜材名稱：</string>
+  <string name="label_command">命令</string>
+  <string name="label_value">數值</string>
+  <string name="label_soak_phase">階段：</string>
+  <string name="label_soak_power">功率：</string>
+  <string name="label_soak_time">時間：</string>
+  <string name="label_vent_mode">排氣設定：</string>
+  <string name="label_plc">PLC：</string>
+  <string name="label_xtal">石英膜厚計：</string>
+  <string name="label_ionsrc">離子源：</string>
+  <string name="label_port_name">Port Name: </string>
+  <string name="label_baud_rate">Baud Rate: </string>
+  <!--<string name="label_egun_no">電子槍編號</string>
+  <string name="label_ionsrc_no">離子源編號</string>-->
+  <string name="label_config_start_vacuum">起始真空</string>
+  <string name="label_config_pumptime">排氣時間</string>
+  <string name="label_config_xtal_life">石英壽命</string>
+  <string name="label_config_stable_time">真空穩定時間</string>
+  <string name="label_config_polycold_temp">冷凍機溫度</string>
+  <string name="label_config_rotate_speed">迴轉轉速</string>
+  <string name="label_config_ionsrc_shutter_delay">離子源遮板延遲</string>
+  <string name="label_config_optical_monitor">光學膜厚監控</string>
+  <string name="label_config_xtal_monitor">石英膜厚監控</string>
+  <string name="label_config_vent_mode">洩氣模式</string>
+  <string name="label_config_speed_check">速率檢查</string>
+  <string name="label_config_vacuum_unit">真空單位</string>
+  <string name="label_config_o2_increment">氧氣增量</string>
+  <string name="label_config_vacuum_increment">真空增量</string>
+  <string name="label_config_egun_increment">電子槍增量</string>
+  <string name="label_config_o2_factor">氧氣因素</string>
+  <string name="label_config_egun_low_factor">電子槍低折射因素</string>
+  <string name="label_config_egun_high_factor">電子槍高折射因素</string>
+  <string name="label_config_boat_low_factor">電極低折射因素</string>
+  <string name="label_config_boat_high_factor">電極高折射因素</string>
+  <string name="label_config_egun_high_max">電子槍高折射上限</string>
+  <string name="label_config_egun_high_min">電子槍高折射下限</string>
+  <string name="label_config_egun_low_max">電子槍低折射上限</string>
+  <string name="label_config_egun_low_min">電子槍低折射下限</string>
+  <string name="label_config_boat_high_max">電極高折射上限</string>
+  <string name="label_config_boat_high_min">電極高折射下限</string>
+  <string name="label_config_boat_low_max">電極低折射上限</string>
+  <string name="label_config_boat_low_min">電極低折射下限</string>
+  <string name="column_layer_no">膜層</string>
+  <string name="column_material">膜材</string>
+  <string name="column_deposit_thick">膜厚</string>
+  <string name="column_tooling">比率</string>
+  <string name="column_layer_method">方法</string>
+  <string name="column_deposit_tolerance">溢鍍量</string>
+  <string name="column_monitor_position">監控片</string>
+  <string name="column_crucible_position">坩鍋</string>
+  <string name="column_egun_no">融藥組別</string>
+  <string name="column_o2_method">通氧方式</string>
+  <string name="column_vacuum_set">真空/流量</string>
+  <string name="column_vacuum_wait">等待真空</string>
+  <string name="column_max_deposit_time">最大時間</string>
+  <string name="column_impact">Impact</string>
+  <string name="column_ionsrc_no">離子源</string>
+  <string name="column_gas1_flow">Gas1 Ar</string>
+  <string name="column_gas2_flow">Gas2 O2</string>
+  <string name="column_discharge_current">Discharge 電流</string>
+  <string name="column_discharge_voltage">Discharge 電壓</string>
+  <string name="column_emission_current">Emission 電流</string>
+  <string name="column_adjust_time">調整時間</string>
+  <string name="column_master_gas_channel">Master Gas</string>
+  <string name="column_shutter_no">遮板</string>
+  <string name="column_beam_off">Beam Off</string>
+  <string name="column_tr1">TR1</string>
+  <string name="column_ts1">TS1</string>
+  <string name="column_tr2">TR2</string>
+  <string name="column_ts2">TS2</string>
+  <string name="column_tr3">TR3</string>
+  <string name="column_ts3">TS3</string>
+  <string name="column_pw1">PW1</string>
+  <string name="column_pw2">PW2</string>
+  <string name="column_pw3">PW3</string>
+  <string name="column_sc1">SW1</string>
+  <string name="column_sc2">SW2</string>
+  <string name="column_sc3">SW3</string>
+  <string name="column_deposit_source">蒸發源</string>
+  <string name="column_masker">修正板</string>
+  <string name="column_rate">速率</string>
+  <string name="column_density">密度</string>
+  <string name="column_zfactor">ZFactor</string>
+  <string name="group_parameter1">參數一</string>
+  <string name="group_parameter2">參數二</string>
+  <string name="group_adjust_increment">調節增量</string>
+  <string name="group_adjust_factor">調節因素</string>
+  <string name="group_power_limit">功率限制</string>
+  <string name="device_plc">PLC</string>
+  <string name="device_xtal">Xtal</string>
+  <string name="device_ionsrc">IonSrc</string>
+  <string name="xtal_state_close">Xtal: Close</string>
+  <string name="xtal_state_ready">Xtal: Ready</string>
+  <string name="xtal_state_idle">Xtal: Idle</string>
+  <string name="xtal_state_deposit">Xtal: Deposit</string>
+  <string name="plc_state_close">PLC: Close</string>
+  <string name="plc_state_ready">PLC: Ready</string>
+  <string name="plc_state_pumping">PLC: Pumping</string>
+  <string name="plc_state_idle">PLC: Idle</string>
+  <string name="plc_state_deposit">PLC: Deposit</string>
+  <string name="plc_state_venting">PLC: Venting</string>
+  <string name="ionsrc_state_close">IonSrc: Close</string>
+  <string name="ionsrc_state_ready">IonSrc: Ready</string>
+  <string name="ionsrc_state_beam_on">IonSrc: BeamOn</string>
+  <string name="process_state_initial">Initial State</string>
+  <string name="process_state_ready">Ready</string>
+  <string name="process_state_pre_deposit">Pre-Deposit</string>
+  <string name="process_state_deposit">Deposit</string>
+  <string name="process_state_post_deposit">Post-Deposit</string>
+  <string name="process_state_idle">Idle</string>
+  <string name="process_state_paused">Paused</string>
+  <string name="process_action_initial">初始化</string>
+  <string name="process_action_check_pumptime">檢查排氣時間</string>
+  <string name="process_action_check_vacuum">檢查真空度</string>
+  <string name="process_action_open_o2valve">開啟氧氣閥</string>
+  <string name="process_action_egun_poweron">開啟電子槍</string>
+  <string name="process_action_control_crucible">坩鍋定位</string>
+  <string name="process_action_control_masker">修正板定位</string>
+  <string name="process_action_o2_presend">預送氧氣</string>
+  <string name="process_action_check_environment">檢查環境</string>
+  <string name="process_action_control_gas">控制氣體</string>
+  <string name="process_action_check_crucible">檢查坩鍋位置</string>
+  <string name="process_action_control_egun">電子槍預融</string>
+  <string name="process_action_control_xtal">設定膜厚計</string>
+  <string name="process_action_control_ionsrc">調節離子源</string>
+  <string name="process_action_open_shutter">開啟遮板</string>
+  <string name="process_action_in_deposit">鍍膜中</string>
+  <string name="process_action_close_shutter">關閉遮板</string>
+  <string name="process_action_egun_zero">電子槍功率歸零</string>
+  <string name="process_action_ionsrc_beam_off">離子源 Beam Off</string>
+  <string name="process_action_o2_zero">氧流量歸零</string>
+  <string name="process_action_finish_layer">結束現在膜層</string>
+  <string name="process_action_finish_all">結束所有膜層</string>
+  <string name="process_action_close_o2valve">關閉氧氣閥</string>
+  <string name="process_action_close_ionsrc">關閉離子源</string>
+  <string name="process_action_close_egun">關閉電子槍</string>
+  <string name="process_action_final">鍍膜結束</string>
+  <string name="info_material_name_empty">膜材名稱空白</string>
+  <string name="info_material_name_repeat">膜材名稱重複</string>
+  <string name="info_save_data_success">資料儲存完成</string>
+  <string name="info_save_data_fail">資料儲存失敗</string>
+  <string name="info_material_input_error">膜材名稱錯誤</string>
+  <string name="info_layer_method_input_error">方法名稱錯誤</string>
+  <string name="log_process_file">製程檔案：</string>
+  <string name="log_start_time">開始時間：</string>
+  <string name="log_start_vacuum">起始真空：</string>
+  <string name="log_current_vacuum">現在真空：</string>
+  <string name="log_pump_time">排氣時間：</string>
+  <string name="log_total_ratio">總比率：</string>
+  <string name="log_chamber_temp">腔體溫度：</string>
+  <string name="log_layer_number">膜層：</string>
+  <string name="log_layer_method">鍍膜方法：</string>
+  <string name="log_tooling">鍍膜比例：</string>
+  <string name="log_thickness_tolerance">溢鍍量：</string>
+  <string name="log_final_thickness">設定膜厚：</string>
+  <string name="log_crucible_position">坩鍋位置：</string>
+  <string name="log_rotate_speed">迴轉轉速：</string>
+  <string name="log_xtal_life">石英壽命：</string>
+  <string name="log_polycold_temp">冷凍機溫度：</string>
+  <string name="log_manual_change_layer">手動換層</string>
+  <string name="log_deposit_stopped">鍍膜中斷</string>
+  <string name="log_deposit_stopped_time">中斷時間：</string>
+  <string name="log_deposit_finished">鍍膜結束</string>
+  <string name="log_deposit_total_time">總時間：</string>
+  <string name="error_exceed_max_deposit_time">超過最大蒸鍍時間</string>
+  <string name="error_egun_shutter_not_open">電子槍遮板未開啟</string>
+  <string name="error_egun_shutter_not_closed">電子槍遮板未關閉</string>
+  <string name="error_boat_shutter_not_open">電極遮板未開啟</string>
+  <string name="error_boat_shutter_not_closed">電極遮板未關閉</string>
+  <string name="error_crystal_fail">振盪片異常</string>
+  <string name="error_exceed_max_power">已達最大功率</string>
+  <string name="error_ionsrc_fail">離子源異常中斷</string>
+  <string name="error_deposit_rate_abnormal">鍍膜速率異常</string>
+  <string name="error_rotate_speed_abnormal">轉速異常</string>
+  <string name="error_polycold_temp_abnormal">冷凍機溫度異常</string>
+  <string name="error_chamber_temp_abnormal">腔體溫度異常</string>
+  
+  
+  <string-array name="layer_method">
+    <item>SOAK</item>
+    <item>CLEAN</item>
+    <item>XTL</item>
+    <item>TIME</item>
+    <item>S1BOAT</item>
+    <item>S2BOAT</item>
+    <item>S3BOAT</item>
+    <item>S4BOAT</item>
+  </string-array>
+  <string-array name="gun_list">
+    <item>電子槍</item>
+    <item>電極1</item>
+    <item>電極2</item>
+    <item>電極3</item>
+    <item>電極4</item>
+  </string-array>
+  <string-array name="vent_mode">
+    <item>手動</item>
+    <item>自動</item>
+  </string-array>
+  <string-array name="control_mode">
+    <item>自動</item>
+    <item>手動</item>
+  </string-array>
+  <string-array name="baud_rate">
+    <item>9600</item>
+    <item>19200</item>
+    <item>38400</item>
+    <item>115200</item>
+  </string-array>
+  <string-array name="log_column_list">
+    <item>時間</item>
+    <item>功率</item>
+    <item>速率</item>
+    <item>膜厚</item>
+    <item>真空</item>
+    <item>氧流量</item>
+    <item>Ar流量</item>
+    <item>O2流量</item>
+    <item>Emi電流</item>
+    <item>Dis電壓</item>
+    <item>Dis電流</item>
+  </string-array>
+</resources>

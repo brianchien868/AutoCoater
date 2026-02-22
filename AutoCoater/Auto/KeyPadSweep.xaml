@@ -1,0 +1,89 @@
+﻿<Window x:Class="Auto.KeypadSweep"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Auto"
+        mc:Ignorable="d"
+        Title="{StaticResource title_keypad}" Width="600"
+        Style="{StaticResource FixedWindowStyle}"
+        WindowStartupLocation="CenterScreen" KeyDown="Window_KeyDown"
+        Closing="Window_Closing"
+        Closed="Window_Closed" Height="776">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="107*"/>
+            <ColumnDefinition Width="43*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60" />
+            <RowDefinition Height="180" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Grid.ColumnSpan="2">
+            <Border Background="LightGoldenrodYellow">
+                <Canvas Height="50">
+                    <Label Name="lblGunNo" Canvas.Left="10" Canvas.Top="0" FontSize="28" Content="Gun " />
+                </Canvas>
+            </Border>
+        </StackPanel>
+        <StackPanel Grid.Row="1" Grid.ColumnSpan="2">
+            <Border Background="AliceBlue">
+                <Canvas Height="50">
+                    <Label Name="lblSweepNo" Canvas.Left="10" Canvas.Top="0" FontSize="28" Content="Sweep: " />
+                    <Label Name="lblSweepValue" Canvas.Left="120" Canvas.Top="0" FontSize="28" Foreground="Magenta" />
+                </Canvas>
+            </Border>
+            <Border>
+                <Canvas Height="60">
+                    <Label Name="lblXP" Canvas.Left="10" Canvas.Top="0" FontSize="28" Content="XP: " />
+                    <Label Name="lblXS" Canvas.Left="150" Canvas.Top="0" FontSize="28" Content="XS: " />
+                    <Label Name="lblYP" Canvas.Left="290" Canvas.Top="0" FontSize="28"  Content="YP: " />
+                    <Label Name="lblYS" Canvas.Left="440" Canvas.Top="0" FontSize="28" Content="YS: " />
+
+                    <Label Name="lblXPValue" Canvas.Left="50" Canvas.Top="0" FontSize="28" Foreground="Red" Margin="10,2.5,2,2.5" />
+                    <Label Name="lblXSValue" Canvas.Left="190" Canvas.Top="0" FontSize="28" Foreground="Red" Margin="10,2.5,2.5,2.5" />
+                    <Label Name="lblYPValue" Canvas.Left="340" Canvas.Top="0" FontSize="28" Foreground="Red" Margin="10,2.5,2.5,2.5" />
+                    <Label Name="lblYSValue" Canvas.Left="480" Canvas.Top="0" FontSize="28" Foreground="Red" Margin="10,2.5,2.5,2.5" />
+                </Canvas>
+            </Border>
+            <Border>
+                <Canvas Height="60">
+                    <Label Name="lblR" Canvas.Left="10" Canvas.Top="0" FontSize="28" Content="R: " />
+                    <Label Name="lblT" Canvas.Left="150" Canvas.Top="0" FontSize="28" Content="T: " />
+                    <Label Name="lblN" Canvas.Left="290" Canvas.Top="0" FontSize="28" Content="N: " />
+
+                    <Label Name="lblRValue" Canvas.Left="50" Canvas.Top="0" FontSize="28" Foreground="Blue" />
+                    <Label Name="lblTValue" Canvas.Left="190" Canvas.Top="0" FontSize="28" Foreground="Blue" />
+                    <Label Name="lblNValue" Canvas.Left="330" Canvas.Top="0" FontSize="28" Foreground="Blue" />
+                </Canvas>
+            </Border>
+
+        </StackPanel>
+        <StackPanel Grid.Row="2" Grid.ColumnSpan="2">
+            <Border BorderBrush="Gray" BorderThickness="5" HorizontalAlignment="Center" Margin="5">
+                <Canvas Name="SweepPreviewCanvas" Width="440" Height="440" Background="WhiteSmoke">
+                    <!-- Crucible boundary circle - 放大80%但保持座標範圍不變 -->
+                    <Ellipse Width="396" Height="396" Stroke="Orange" StrokeThickness="5" Canvas.Left="22" Canvas.Top="22" />
+                    <!-- Center crosshairs -->
+                    <Line X1="220" Y1="0" X2="220" Y2="440" Stroke="Gray" StrokeThickness="2" />
+                    <Line X1="0" Y1="220" X2="440" Y2="220" Stroke="Gray" StrokeThickness="2" />
+                    <!-- Axis labels -->
+                    <Label Canvas.Top="0" Canvas.Left="220" Content="X-" FontSize="14" />
+                    <Label Canvas.Top="415" Canvas.Left="220" Content="X+" FontSize="14" />
+                    <Label Canvas.Top="220" Canvas.Left="0" Content="Y-" FontSize="14" />
+                    <Label Canvas.Top="220" Canvas.Left="415" Content="Y+" FontSize="14" />
+                    <!-- Sweep ellipse (added programmatically) -->
+                </Canvas>
+            </Border>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="5,0,5,5">
+                <Label Name="lblTestNote" FontSize="15" Content="" Foreground="Purple" Margin="5,0" />
+                <Label Name="lblSaveNote" FontSize="15" Content="Press ＊ Key to Save." Foreground="Purple" Margin="5,5,5,5" />
+                <Button Name="btnSave" Content="儲存" FontSize="15" Width="80" Height="30"
+                        Margin="10,0,0,0" Click="btnSave_Click"
+                        Background="LightGreen" FontWeight="Bold" />
+            </StackPanel>
+        </StackPanel>
+
+    </Grid>
+</Window>

@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{BFE56B4D-1224-43D7-9CEA-114332574348}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AutoCoater</RootNamespace>
+    <AssemblyName>AutoCoater</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Coater">
+      <HintPath>..\..\CoaterLib\Coater\bin\Debug\Coater.dll</HintPath>
+    </Reference>
+    <Reference Include="Gigasoft.ProEssentials, Version=8.0.5695.24026, Culture=neutral, PublicKeyToken=38150f10c0d12be5, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\CoaterLib\Coater\bin\Debug\Gigasoft.ProEssentials.dll</HintPath>
+    </Reference>
+    <Reference Include="IonSrc">
+      <HintPath>..\..\IonSrcLib\IonSrc\bin\Debug\IonSrc.dll</HintPath>
+    </Reference>
+    <Reference Include="IonSrcTest">
+      <HintPath>..\..\IonSrcLib\IonSrcTest\bin\Debug\IonSrcTest.exe</HintPath>
+    </Reference>
+    <Reference Include="KRI">
+      <HintPath>..\..\IonSrcLib\KRI\bin\Debug\KRI.dll</HintPath>
+    </Reference>
+    <Reference Include="MarkII, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\IonSrcLib\MarkII\bin\Debug\MarkII.dll</HintPath>
+    </Reference>
+    <Reference Include="MicrexF">
+      <HintPath>..\..\PLCLib\MicrexF\bin\Debug\MicrexF.dll</HintPath>
+    </Reference>
+    <Reference Include="MicrexSX, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\PLCLib\MicrexSX\bin\Debug\MicrexSX.dll</HintPath>
+    </Reference>
+    <Reference Include="PLC">
+      <HintPath>..\..\PLCLib\PLC\bin\Debug\PLC.dll</HintPath>
+    </Reference>
+    <Reference Include="PLCTest">
+      <HintPath>..\..\PLCLib\PLCTest\bin\Debug\PLCTest.exe</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Xtal">
+      <HintPath>..\..\XtalLib\Xtal\bin\Debug\Xtal.dll</HintPath>
+    </Reference>
+    <Reference Include="XtalTest">
+      <HintPath>..\..\XtalLib\XtalTest\bin\Debug\XtalTest.exe</HintPath>
+    </Reference>
+    <Reference Include="XTC3, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\XtalLib\XTC3\bin\Debug\XTC3.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BaseEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BaseEditor.Designer.cs">
+      <DependentUpon>BaseEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChartJS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChartJS.Designer.cs">
+      <DependentUpon>ChartJS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CheckPumpTime.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CheckPumpTime.Designer.cs">
+      <DependentUpon>CheckPumpTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CheckXtalLife.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CheckXtalLife.Designer.cs">
+      <DependentUpon>CheckXtalLife.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ConfigEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConfigEditor.Designer.cs">
+      <DependentUpon>ConfigEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataLog.Designer.cs">
+      <DependentUpon>DataLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EGunEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EGunEditor.Designer.cs">
+      <DependentUpon>EGunEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EGunPower.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EGunPower.Designer.cs">
+      <DependentUpon>EGunPower.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IonSrcEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IonSrcEditor.Designer.cs">
+      <DependentUpon>IonSrcEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IonSrcTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IonSrcTest.Designer.cs">
+      <DependentUpon>IonSrcTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainProcess.cs" />
+    <Compile Include="PEChart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PEChart.Designer.cs">
+      <DependentUpon>PEChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLCTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLCTest.Designer.cs">
+      <DependentUpon>PLCTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProcessEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProcessEditor.Designer.cs">
+      <DependentUpon>ProcessEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Resource.cs" />
+    <Compile Include="SubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForm.Designer.cs">
+      <DependentUpon>SubForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestForm.Designer.cs">
+      <DependentUpon>TestForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VirtualPort.cs" />
+    <Compile Include="XMLForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="XMLForm.Designer.cs">
+      <DependentUpon>XMLForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="XtalTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="XtalTest.Designer.cs">
+      <DependentUpon>XtalTest.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BaseEditor.resx">
+      <DependentUpon>BaseEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChartJS.resx">
+      <DependentUpon>ChartJS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheckPumpTime.resx">
+      <DependentUpon>CheckPumpTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheckXtalLife.resx">
+      <DependentUpon>CheckXtalLife.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConfigEditor.resx">
+      <DependentUpon>ConfigEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataLog.resx">
+      <DependentUpon>DataLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EGunEditor.resx">
+      <DependentUpon>EGunEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EGunPower.resx">
+      <DependentUpon>EGunPower.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IonSrcEditor.resx">
+      <DependentUpon>IonSrcEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IonSrcTest.resx">
+      <DependentUpon>IonSrcTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PEChart.resx">
+      <DependentUpon>PEChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLCTest.resx">
+      <DependentUpon>PLCTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProcessEditor.resx">
+      <DependentUpon>ProcessEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="TestForm.resx">
+      <DependentUpon>TestForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="XMLForm.resx">
+      <DependentUpon>XMLForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="XtalTest.resx">
+      <DependentUpon>XtalTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\DataSources\MainForm.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

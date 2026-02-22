@@ -1,0 +1,356 @@
+﻿<Window
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:System="clr-namespace:System;assembly=mscorlib"
+    xmlns:Plot="clr-namespace:CoaterLib;assembly=Plot"
+    x:Class="Auto.MainWindow"
+    Title="{StaticResource title_main_window}" Height="900" Width="1200" Style="{StaticResource WindowStyle}"
+    WindowStartupLocation="CenterScreen" WindowState="Maximized"
+    Closing="Window_Closing" PreviewKeyDown="Window_PreviewKeyDown">
+
+    <DockPanel>
+        <!-- Top -->
+        <Menu DockPanel.Dock="Top" Height="35">
+            <MenuItem Name="FileMenu" Header="{StaticResource menu_file}" Margin="5">
+                <MenuItem Name="FileOpenMenu" Header="{StaticResource menu_file_open}"
+                          Click="FileOpenMenu_Click" />
+                <MenuItem Name="FileLogMenu" Header="{StaticResource menu_file_log}"
+                          Click="FileOpenLog_Click" />
+                <MenuItem Name="FilePortMenu" Header="{StaticResource menu_file_port}"
+                          Click="FilePortMenu_Click" />
+                <MenuItem Name="FilePasswordMenu" Header="{StaticResource menu_file_password}"
+                          Click="FilePasswordMenu_Click" />
+                <MenuItem Name="FileExitMenu" Header="{StaticResource menu_file_exit}"
+                          Click="FileExitMenu_Click" />
+                <MenuItem Name="FileConvertMenu" Header="Convert..."
+                          Click="FileConvertMenu_Click" />
+            </MenuItem>
+            <MenuItem Name="EditMenu" Header="{StaticResource menu_edit}" Margin="5">
+                <MenuItem Name="EditConfigMenu" Header="{StaticResource menu_edit_config}"
+                          Click="EditConfigMenu_Click" />
+                <MenuItem Name="EditProcessMenu" Header="{StaticResource menu_edit_process}"
+                          Click="EditProcessMenu_Click" />
+
+                <MenuItem Name="EditEGunMenu" Header="{StaticResource menu_edit_egun}"
+                          Click="EditEGunMenu_Click" />
+                <MenuItem Name="EditSweepMenu" Header="{StaticResource menu_sweep}"
+                             Click="EditSweepMenu_Click" />
+                <MenuItem Name="EditIonSrcMenu" Header="{StaticResource menu_edit_ionsrc}"
+                          Click="EditIonSrcMenu_Click" />
+                <MenuItem Name="EditMaterialMenu" Header="{StaticResource menu_edit_material}"
+                          Click="EditMaterialMenu_Click" />
+                <MenuItem Name="EditXTC3Menu" Header="{StaticResource menu_edit_xtc3}" 
+                          Click="EditXTC3Menu_Click" Visibility="Hidden" />
+
+            </MenuItem>
+            <MenuItem Name="DepositMenu" Header="{StaticResource menu_deposit}" Margin="5">
+                <MenuItem Name="DepositStartMenu" Header="{StaticResource menu_deposit_start}"
+                          Click="DepositStartMenu_Click" />
+                <MenuItem Name="DepositRestartMenu" Header="{StaticResource menu_deposit_restart}"
+                          Click="DepositRestartMenu_Click" />
+                <MenuItem Name="DepositSkipMenu" Header="{StaticResource menu_deposit_skip}"
+                          Click="DepositSkipMenu_Click" />
+                <MenuItem Name="DepositStopMenu" Header="{StaticResource menu_deposit_stop}"
+                          Click="DepositStopMenu_Click" />
+            </MenuItem>
+            <MenuItem x:Name="SweepMenu" Header="{StaticResource menu_sweep}" Margin="5"  >
+                <MenuItem x:Name="SweepCalibrationMenu" Header="{StaticResource menu_sweep_calibration}" 
+              Click="SweepCalibrationMenu_Click" />
+                <MenuItem x:Name="SweepKeypadMenu" Header="{StaticResource menu_sweep_keypad}" Click="SweepKeypadMenu_Click" 
+               />
+            </MenuItem>
+            <MenuItem Name="TestMenu" Header="{StaticResource menu_test}" Margin="5">
+                <MenuItem Name="TestPLCMenu" Header="{StaticResource menu_test_plc}"
+                          Click="TestPLCMenu_Click" />
+                <MenuItem Name="TestXtalMenu" Header="{StaticResource menu_test_xtal}"
+                          Click="TestXtalMenu_Click" />
+                <MenuItem Name="TestIonSrcMenu" Header="{StaticResource menu_test_ionsrc}"
+                          Click="TestIonSrcMenu_Click" />
+                <MenuItem Name="TestPumpingCurveMenu" Header="{StaticResource menu_test_pumping_curve}"
+                          Click="TestPumpingCurveMenu_Click"/>
+                <MenuItem Name="TestXtalDetectionMenu" Header="{StaticResource menu_test_xtal_detection}"
+                          Click="TestXtalDetectionMenu_Click"/>
+            </MenuItem>
+            <MenuItem Name="LangMenu" Header="{StaticResource menu_language}" Margin="5">
+                <MenuItem Name="LangEnMenu" Header="{StaticResource menu_language_en_us}"
+                          Click="LangEnMenu_Click" />
+                <MenuItem Name="LangChMenu" Header="{StaticResource menu_language_zh_tw}"
+                          Click="LangChMenu_Click" />
+            </MenuItem>
+        </Menu>
+        <!-- Bottom -->
+        <StatusBar Name="StatusLine" DockPanel.Dock="Bottom" Height="30">
+            <StatusBarItem>
+                <TextBlock Name="StatusText"></TextBlock>
+            </StatusBarItem>
+        </StatusBar>
+        <!-- Middle -->
+        <Grid DockPanel.Dock="Top">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="35" />
+                <RowDefinition Height="35" />
+                <RowDefinition Height="35" />
+                <RowDefinition Height="35" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="194*" />
+                <ColumnDefinition Width="162*" />
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="162*" />
+                <ColumnDefinition Width="162*" />
+                <ColumnDefinition Width="162*" />
+                <ColumnDefinition Width="120" />
+                <ColumnDefinition Width="120" />
+                <ColumnDefinition Width="120" />
+            </Grid.ColumnDefinitions>
+
+            <Label Name="lblLayerNo" Grid.Column="0"
+               Content="{StaticResource label_layer_info}" Margin="2,0,0,0" />
+            <Label Name="lblLayerMethod" Grid.Column="1"
+               Content="{StaticResource label_method}" Margin="2,0,0,0" />
+            <Label Name="lblMaterial" Grid.Column="3"
+               Content="{StaticResource label_material}" Margin="3,0,0,0" />
+            <Label Name="lblCruciblePosition" Grid.Column="4"
+               Content="{StaticResource label_crucible_position}" Margin="2,0,0,0" />
+            <Label Name="lblSweep" Grid.Row="1" Grid.Column="0"
+               Content="{StaticResource label_egun_sweep}" Margin="2,0,0,0" />
+            <Label Name="lblDepositSource" Grid.Row="1" Grid.Column="1"
+               Content="{StaticResource label_deposit_source}" Margin="2,0,0,0" />
+            <Label Name="lblXtalLife" Grid.Row="1" Grid.Column="3"
+               Content="{StaticResource label_xtal_life}" Margin="3,0,0,0" />
+            <Label Name="lblXtalPosition" Grid.Row="1" Grid.Column="4"
+               Content="{StaticResource label_crystal_number}" Margin="2,0,0,0" />
+            <Label Name="lblLayerDepositTime" Grid.Column="5"
+               Content="{StaticResource label_layer_deposit_time}" Margin="3,0,0,0" />
+            <Label Name="lblTotalDepositTime" Grid.Row="1" Grid.Column="5"
+               Content="{StaticResource label_total_deposit_time}" Margin="3,0,0,0" />
+
+            <Label Name="lblFinalThickness" Grid.Row="2" Grid.Column="0" Foreground="Red"
+               Content="{StaticResource label_thickness_sp}" Margin="2,0,0,0" />
+            <Label Name="lblRateSet" Grid.Row="2" Grid.Column="1" Foreground="Red"
+               Content="{StaticResource label_rate_sp}" Margin="2,0,0,0" />
+            <Label Name="lblPowerSet" Grid.Row="2" Grid.Column="3" Foreground="Red"
+               Content="{StaticResource label_power_sp}" Margin="3,0,0,0" />
+            <Label Name="lblChamberGasSet" Grid.Row="2" Grid.Column="4" Foreground="Red"
+               Content="{StaticResource label_gas_flow_sp}" Margin="2,0,0,0" />
+            <Label Name="lblChamberVacuumSet" Grid.Row="2" Grid.Column="5" Foreground="Red"
+               Content="{StaticResource label_vacuum_sp}" Margin="3,0,0,0" />
+
+            <Label Name="lblThickness" Grid.Row="3" Grid.Column="0" Foreground="Blue"
+               Content="{StaticResource label_thickness_pv}" Margin="2,0,0,0" />
+            <Label Name="lblRate" Grid.Row="3" Grid.Column="1" Foreground="Blue"
+               Content="{StaticResource label_rate_pv}" Margin="2,0,0,0" />
+            <Label Name="lblPower" Grid.Row="3" Grid.Column="3" Foreground="Blue"
+               Content="{StaticResource label_power_pv}" Margin="3,0,0,0" />
+            <Label Name="lblChamberGas" Grid.Row="3" Grid.Column="4" Foreground="Blue"
+               Content="{StaticResource label_gas_flow_pv}" Margin="2,0,0,0" />
+            <Label Name="lblChamberVacuum" Grid.Row="3" Grid.Column="5" Foreground="Blue"
+               Content="{StaticResource label_vacuum_pv}" Margin="3,0,0,0" />
+
+            <Button Name="btnIncreaseO2" Grid.Column="6" Content="{StaticResource button_increase_o2}"
+                Click="btnIncreaseO2_Click" Width="98" IsEnabled="False" />
+            <Button Name="btnDecreaseO2" Grid.Row="1" Grid.Column="6" Content="{StaticResource button_decrease_o2}"
+                Click="btnDecreaseO2_Click" Width="98" IsEnabled="False" />
+            <Button Name="btnIncreasePower" Grid.Column="7" Content="{StaticResource button_increase_power}"
+                Click="btnIncreasePower_Click" Width="98" />
+            <Button Name="btnDecreasePower" Grid.Row="1" Grid.Column="7" Content="{StaticResource button_decrease_power}"
+                Click="btnDecreasePower_Click" Width="98" />
+            <Button Name="btnNextLayer" Grid.Column="8" Content="{StaticResource button_next_layer}"
+                Click="btnNextLayer_Click" Width="98" />
+            <Button Name="btnGiveUp" Grid.Row="1" Grid.Column="8" Content="{StaticResource button_give_up}"
+                Click="btnStop_Click" Width="98" Foreground="Red" />
+            <Label Name="lblLayerChangeMode" Grid.Row="2" Grid.Column="7" Content="{StaticResource label_layer_change_mode}" Width="98" HorizontalAlignment="Center" />
+            <Button Name="btnLayerChangeMode" Grid.Row="2" Grid.Column="8" Content="{StaticResource button_auto}"
+                Click="btnLayerChangeMode_Click" Width="98"/>
+            <Label Name="lblRateControl" Grid.Row="3" Grid.Column="7" Content="{StaticResource label_rate_control}" Width="98" HorizontalAlignment="Center" />
+            <Button Name="btnRateControl" Grid.Row="3" Grid.Column="8" Content="{StaticResource button_auto}"
+                Click="btnRateControl_Click" Width="98" />
+
+            <Label Name="lblStatus" Grid.Row="2" Grid.RowSpan="2" Grid.Column="6" Height="50" Width="100" VerticalAlignment="Top" HorizontalAlignment="Center"
+                   VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Background="Gold" Foreground="Green" FontFamily="Sans" FontWeight="Black" FontSize="20" Content="Standby" Margin="0,11,0,0" />
+        </Grid>
+        <Separator DockPanel.Dock="Top" />
+        <Grid DockPanel.Dock="Top">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="10" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="10" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="200" />
+            </Grid.ColumnDefinitions>
+
+            <Plot:DataPlot x:Name="ThickPlot" Grid.Row="0" Grid.Column="0" />
+            <Plot:DataPlot x:Name="RatePlot" Grid.Row="0" Grid.Column="1" />
+            <Separator Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" />
+            <Plot:DataPlot x:Name="VacuumPlot" Grid.Row="2" Grid.Column="0" />
+            <Plot:DataPlot x:Name="GasPlot" Grid.Row="2" Grid.Column="1" />
+            <Separator Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" />
+            <Plot:DataPlot x:Name="PowerPlot" Grid.Row="4" Grid.Column="0" />
+            <Plot:DataPlot x:Name="TempPlot" Grid.Row="4" Grid.Column="1" />
+            <TreeView Name="InfoList" Grid.Row="0" Grid.RowSpan="5" Grid.Column="2"></TreeView>
+        </Grid>
+    </DockPanel>
+
+    <!--<Grid ShowGridLines="False">-->
+    <!--<Grid.RowDefinitions>
+            <RowDefinition Height="35" />
+            <RowDefinition Height="35" />
+            <RowDefinition Height="35" />
+            <RowDefinition Height="35" />
+            <RowDefinition Height="35" />
+            <RowDefinition Height="10" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="10" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="10" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="25" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="100" />
+            <ColumnDefinition Width="100" />
+            <ColumnDefinition Width="100" />
+        </Grid.ColumnDefinitions>-->
+    <!-- Top -->
+    <!--<Menu Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="9">
+            <MenuItem Name="FileMenu" Header="{StaticResource menu_file}" Margin="5">
+                <MenuItem Name="FileOpenMenu" Header="{StaticResource menu_file_open}"
+                          Click="FileOpenMenu_Click" />
+                <MenuItem Name="FileLogMenu" Header="{StaticResource menu_file_log}"
+                          Click="FileOpenLog_Click" />
+                <MenuItem Name="FilePortMenu" Header="{StaticResource menu_file_port}"
+                          Click="FilePortMenu_Click" />
+                <MenuItem Name="FilePasswordMenu" Header="{StaticResource menu_file_password}"
+                          Click="FilePasswordMenu_Click" />
+                <MenuItem Name="FileExitMenu" Header="{StaticResource menu_file_exit}"
+                          Click="FileExitMenu_Click" />
+                <MenuItem Name="FileConvertMenu" Header="Convert..."
+                          Click="FileConvertMenu_Click" />
+            </MenuItem>
+            <MenuItem Name="EditMenu" Header="{StaticResource menu_edit}" Margin="5">
+                <MenuItem Name="EditConfigMenu" Header="{StaticResource menu_edit_config}"
+                          Click="EditConfigMenu_Click" />
+                <MenuItem Name="EditProcessMenu" Header="{StaticResource menu_edit_process}"
+                          Click="EditProcessMenu_Click" />
+                <MenuItem Name="EditEGunMenu" Header="{StaticResource menu_edit_egun}"
+                          Click="EditEGunMenu_Click" />
+                <MenuItem Name="EditIonSrcMenu" Header="{StaticResource menu_edit_ionsrc}"
+                          Click="EditIonSrcMenu_Click" />
+                <MenuItem Name="EditMaterialMenu" Header="{StaticResource menu_edit_material}"
+                          Click="EditMaterialMenu_Click" />
+            </MenuItem>
+            <MenuItem Name="DepositMenu" Header="{StaticResource menu_deposit}" Margin="5">
+                <MenuItem Name="DepositStartMenu" Header="{StaticResource menu_deposit_start}"
+                          Click="DepositStartMenu_Click" />
+                <MenuItem Name="DepositRestartMenu" Header="{StaticResource menu_deposit_restart}"
+                          Click="DepositRestartMenu_Click" />
+                <MenuItem Name="DepositSkipMenu" Header="{StaticResource menu_deposit_skip}"
+                          Click="DepositSkipMenu_Click" />
+                <MenuItem Name="DepositStopMenu" Header="{StaticResource menu_deposit_stop}"
+                          Click="DepositStopMenu_Click" />
+            </MenuItem>
+            <MenuItem Name="TestMenu" Header="{StaticResource menu_test}" Margin="5">
+                <MenuItem Name="TestPLCMenu" Header="{StaticResource menu_test_plc}"
+                          Click="TestPLCMenu_Click" />
+                <MenuItem Name="TestXtalMenu" Header="{StaticResource menu_test_xtal}"
+                          Click="TestXtalMenu_Click" />
+                <MenuItem Name="TestIonSrcMenu" Header="{StaticResource menu_test_ionsrc}"
+                          Click="TestIonSrcMenu_Click" />
+            </MenuItem>
+        </Menu>-->
+    <!-- Left -->
+    <!--<Label Name="lblLayerNo" Grid.Row="1" Grid.Column="0"
+               Content="{StaticResource label_layer_info}" />
+        <Label Name="lblLayerMethod" Grid.Row="1" Grid.Column="1"
+               Content="{StaticResource label_method}" />
+        <Label Name="lblMaterial" Grid.Row="1" Grid.Column="2"
+               Content="{StaticResource label_material}" />
+        <Label Name="lblCruciblePosition" Grid.Row="1" Grid.Column="3"
+               Content="{StaticResource label_crucible_position}" />
+        <Label Name="lblDepositSource" Grid.Row="2" Grid.Column="0"
+               Content="{StaticResource label_deposit_source}" />
+        <Label Name="lblSweep" Grid.Row="2" Grid.Column="1"
+               Content="{StaticResource label_egun_sweep}" />
+        <Label Name="lblXtalLife" Grid.Row="2" Grid.Column="2"
+               Content="{StaticResource label_xtal_life}" />
+        <Label Name="lblXtalPosition" Grid.Row="2" Grid.Column="3"
+               Content="{StaticResource label_crystal_number}" />
+        <Label Name="lblLayerDepositTime" Grid.Row="1" Grid.Column="4"
+               Content="{StaticResource label_layer_deposit_time}" />
+        <Label Name="lblTotalDepositTime" Grid.Row="2" Grid.Column="4"
+               Content="{StaticResource label_total_deposit_time}" />
+        
+        <Label Name="lblFinalThickness" Grid.Row="3" Grid.Column="0" Foreground="Red"
+               Content="{StaticResource label_thickness_sp}" />
+        <Label Name="lblRateSet" Grid.Row="3" Grid.Column="1" Foreground="Red"
+               Content="{StaticResource label_rate_sp}" />
+        <Label Name="lblPowerSet" Grid.Row="3" Grid.Column="2" Foreground="Red"
+               Content="{StaticResource label_power_sp}" />
+        <Label Name="lblChamberGasSet" Grid.Row="3" Grid.Column="3" Foreground="Red"
+               Content="{StaticResource label_gas_flow_sp}" />
+        <Label Name="lblChamberVacuumSet" Grid.Row="3" Grid.Column="4" Foreground="Red"
+               Content="{StaticResource label_vacuum_sp}" />
+        
+        <Label Name="lblThickness" Grid.Row="4" Grid.Column="0" Foreground="Blue"
+               Content="{StaticResource label_thickness_pv}" />
+        <Label Name="lblRate" Grid.Row="4" Grid.Column="1" Foreground="Blue"
+               Content="{StaticResource label_rate_pv}" />
+        <Label Name="lblPower" Grid.Row="4" Grid.Column="2" Foreground="Blue"
+               Content="{StaticResource label_power_pv}" />
+        <Label Name="lblChamberGas" Grid.Row="4" Grid.Column="3" Foreground="Blue"
+               Content="{StaticResource label_gas_flow_pv}" />
+        <Label Name="lblChamberVacuum" Grid.Row="4" Grid.Column="4" Foreground="Blue"
+               Content="{StaticResource label_vacuum_pv}" />-->
+    <!--<Label Name="lblRateFactor" Grid.Row="1" Grid.Column="5"
+               Content="Factor: " />-->
+
+    <!--<Button Name="btnIncreaseO2" Grid.Row="1" Grid.Column="6" Content="{StaticResource button_increase_o2}"
+                Click="btnIncreaseO2_Click" />
+        <Button Name="btnDecreaseO2" Grid.Row="2" Grid.Column="6" Content="{StaticResource button_decrease_o2}"
+                Click="btnDecreaseO2_Click" />
+        <Button Name="btnIncreasePower" Grid.Row="1" Grid.Column="7" Content="{StaticResource button_increase_power}"
+                Click="btnIncreasePower_Click" />
+        <Button Name="btnDecreasePower" Grid.Row="2" Grid.Column="7" Content="{StaticResource button_decrease_power}"
+                Click="btnDecreasePower_Click" />
+        <Button Name="btnNextLayer" Grid.Row="1" Grid.Column="8" Content="{StaticResource button_next_layer}"
+                Click="btnNextLayer_Click" />
+        <Button Name="btnGiveUp" Grid.Row="2" Grid.Column="8" Content="{StaticResource button_give_up}"
+                Click="btnStop_Click" />
+        <Label Name="lblLayerChangeMode" Grid.Row="3" Grid.Column="7" Content="{StaticResource label_layer_change_mode}" />
+        <Button Name="btnLayerChangeMode" Grid.Row="3" Grid.Column="8" Content="{StaticResource button_auto}"
+                Click="btnLayerChangeMode_Click"/>
+        <Label Name="lblRateControl" Grid.Row="4" Grid.Column="7" Content="{StaticResource label_rate_control}" />
+        <Button Name="btnRateControl" Grid.Row="4" Grid.Column="8" Content="{StaticResource button_auto}"
+                Click="btnRateControl_Click" />-->
+    <!--<Separator Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="9" />
+        <Plot:DataPlot x:Name="ThickPlot" Grid.Row="6" Grid.Column="0" Grid.ColumnSpan="3" />
+        <Plot:DataPlot x:Name="RatePlot" Grid.Row="6" Grid.Column="3" Grid.ColumnSpan="3" />
+        <Separator Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="6" />
+        <Plot:DataPlot x:Name="VacuumPlot" Grid.Row="8" Grid.Column="0" Grid.ColumnSpan="3" />
+        <Plot:DataPlot x:Name="GasPlot" Grid.Row="8" Grid.Column="3" Grid.ColumnSpan="3" />
+        <Separator Grid.Row="9" Grid.Column="0" Grid.ColumnSpan="6" />
+        <Plot:DataPlot x:Name="PowerPlot" Grid.Row="10" Grid.Column="0" Grid.ColumnSpan="3" />
+        <Plot:DataPlot x:Name="TempPlot" Grid.Row="10" Grid.Column="3" Grid.ColumnSpan="3" />-->
+    <!-- Right -->
+    <!--<DockPanel Grid.Row="6" Grid.RowSpan="5" Grid.Column="6" Grid.ColumnSpan="3">
+            <TreeView Name="InfoList" DockPanel.Dock="Top"></TreeView>
+        </DockPanel>-->
+    <!-- Bottom -->
+    <!--<StatusBar Name="StatusLine" Grid.Row="11" Grid.Column="0" Grid.ColumnSpan="8">
+            <StatusBarItem>
+                <TextBlock Name="StatusText"></TextBlock>
+            </StatusBarItem>
+        </StatusBar>-->
+    <!--</Grid>-->
+</Window>

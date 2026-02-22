@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34003.232
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auto", "Auto\Auto.csproj", "{B60E3352-D674-447C-A94E-7BDE80C5E7A6}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "AutoMonitoringSystem LP-1006", "AutoMonitoringSystem LP-1006\AutoMonitoringSystem LP-1006.vdproj", "{1201A533-3911-49F9-A91F-D0252E1B36D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{B60E3352-D674-447C-A94E-7BDE80C5E7A6}.Release|x86.ActiveCfg = Release|Any CPU
+		{1201A533-3911-49F9-A91F-D0252E1B36D8}.Debug|Any CPU.ActiveCfg = Debug
+		{1201A533-3911-49F9-A91F-D0252E1B36D8}.Debug|Mixed Platforms.ActiveCfg = Debug
+		{1201A533-3911-49F9-A91F-D0252E1B36D8}.Debug|x86.ActiveCfg = Debug
+		{1201A533-3911-49F9-A91F-D0252E1B36D8}.Release|Any CPU.ActiveCfg = Release
+		{1201A533-3911-49F9-A91F-D0252E1B36D8}.Release|Mixed Platforms.ActiveCfg = Release
+		{1201A533-3911-49F9-A91F-D0252E1B36D8}.Release|x86.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36E75A7A-8B2B-4CCB-9FFF-6351797C33BA}
+	EndGlobalSection
+EndGlobal

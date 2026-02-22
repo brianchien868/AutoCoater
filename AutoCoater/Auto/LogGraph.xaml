@@ -1,0 +1,45 @@
+﻿<Window x:Class="Auto.LogGraph"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:Plot="clr-namespace:CoaterLib;assembly=Plot"
+        Title="{StaticResource title_log_graph}" Height="900" Width="1100" Style="{StaticResource WindowStyle}"
+        WindowStartupLocation="CenterScreen"
+        Closed="Window_Closed">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="60" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        
+        <Plot:DataPlot x:Name="ThickPlot" Grid.Row="0" Grid.Column="0" />
+        <Plot:DataPlot x:Name="RatePlot" Grid.Row="0" Grid.Column="1" />
+        <Plot:DataPlot x:Name="VacuumPlot" Grid.Row="1" Grid.Column="0" />
+        <Plot:DataPlot x:Name="GasPlot" Grid.Row="1" Grid.Column="1" />
+        <Plot:DataPlot x:Name="PowerPlot" Grid.Row="2" Grid.Column="0" />
+        <Plot:DataPlot x:Name="TempPlot" Grid.Row="2" Grid.Column="1" />
+
+        <DockPanel Grid.Row="3" Grid.Column="0">
+            <DatePicker Name="LogDate" DockPanel.Dock="Left" SelectedDateChanged="LogDate_SelectedDateChanged" />
+            <Button Name="btnOpenFile" DockPanel.Dock="Right" Content="{StaticResource button_open_file}"
+                    Click="btnOpenFile_Click" />
+            <ComboBox Name="LogList" DockPanel.Dock="Left" Style="{StaticResource ComboBoxStretchStyle}"
+                      SelectionChanged="LogList_SelectionChanged" />
+        </DockPanel>
+        
+        <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal">
+            <Button Name="btnPrevLayer" Content="{StaticResource button_prev_layer}"
+                    Click="btnPrevLayer_Click" />
+            <ComboBox Name="LayerList" SelectionChanged="LayerList_SelectionChanged" />
+            <Button Name="btnNextLayer" Content="{StaticResource button_next_layer}"
+                    Click="btnNextLayer_Click" />
+            <Label Name="lblFinalThickness" Content="{StaticResource label_final_thickness}" />
+        </StackPanel>
+    </Grid>
+</Window>

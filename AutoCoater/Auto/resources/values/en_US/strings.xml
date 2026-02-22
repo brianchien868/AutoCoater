@@ -1,0 +1,413 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+  <string name="info_choose_process_file">Please select a process file.</string>
+  <string name="menu_file">File</string>
+  <string name="menu_file_new">New</string>
+  <string name="menu_file_open">Open Process</string>
+  <string name="menu_file_log">View Log Graph</string>
+  <string name="menu_file_port">Com Port</string>
+  <string name="menu_file_close">Close</string>
+  <string name="menu_file_exit">Exit</string>
+  <string name="menu_deposit">Deposit</string>
+  <string name="menu_deposit_start">Start</string>
+  <string name="menu_deposit_restart">Restart</string>
+  <string name="menu_deposit_skip">Skip to Next</string>
+  <string name="menu_deposit_stop">Stop</string>
+  <string name="menu_edit">Edit</string>
+  <string name="menu_edit_config">Config</string>
+  <string name="menu_edit_process">Process</string>
+  <string name="menu_edit_egun">EGun</string>
+  <string name="menu_edit_ionsrc">IonSrc</string>
+  <string name="menu_edit_material">Material</string>
+  <string name="menu_test">Test</string>
+  <string name="menu_test_xtal">Xtal</string>
+  <string name="menu_test_plc">PLC</string>
+  <string name="menu_test_ionsrc">IonSrc</string>
+  <string name="title_alarm_dialog">Warning</string>
+  <string name="title_check_pump_time">Condition Checking</string>
+  <string name="title_check_xtal_life">Xtal Life</string>
+  <string name="title_comport_setting">Com Port</string>
+  <string name="title_config_editor">Config Editor</string>
+  <string name="title_deposit_restart">Deposit Restart</string>
+  <string name="title_egun_editor">EGun Editor</string>
+  <string name="title_egun_power">EGun Power</string>
+  <string name="title_finish_dialog">Finish</string>
+  <string name="title_ionsrc_config">IonSrc Config</string>
+  <string name="title_ionsrc_editor">IonSrc Editor</string>
+  <string name="title_ionsrc_test">IonSrc Test</string>
+  <string name="title_log_graph">Log</string>
+  <string name="title_log_text">Log Text</string>
+  <string name="title_main_window">Auto Coating</string>
+  <string name="title_material_editor">Material Editor</string>
+  <string name="title_plc_test">PLC Test</string>
+  <string name="title_process_editor">Process Editor</string>
+  <string name="title_vent_dialog">Vent Config</string>
+  <string name="title_xtal_test">Xtal Test</string>
+  <string name="plot_title_egun_power">EGun Power</string>
+  <string name="plot_xaxis_time">Time</string>
+  <string name="plot_yaxis_egun_power">EGun Power</string>
+  <string name="plot_subset_egun_power">EGun Power</string>
+  <string name="plot_title_main">Deposit Status</string>
+  <string name="plot_yaxis_deposit_thick">Deposit Thickness</string>
+  <string name="plot_yaxis_deposit_rate">Deposit Rate</string>
+  <string name="plot_yaxis_gas_flow">Chamber Gas Flow</string>
+  <string name="plot_subset_deposit_thick">Deposit Thickness</string>
+  <string name="plot_subset_deposit_rate">Deposit Rate</string>
+  <string name="plot_subset_gas_flow">Chamber Gas Flow</string>
+  <string name="plot_title_sub">Environment Status</string>
+  <string name="plot_yaxis_vacuum">Chamber Vacuum</string>
+  <string name="plot_yaxis_gas1_flow">Ar Flow</string>
+  <string name="plot_yaxis_gas2_flow">O2 Flow</string>
+  <string name="plot_yaxis_temp">Temperature</string>
+  <string name="plot_subset_vacuum">Chamber Vacuum</string>
+  <string name="plot_subset_gas1_flow">Ar Flow</string>
+  <string name="plot_subset_gas2_flow">O2 Flow</string>
+  <string name="plot_subset_temp">Temperature</string>
+  <string name="button_ok">OK</string>
+  <string name="button_cancel">Cancel</string>
+  <string name="button_connect">Connect</string>
+  <string name="button_disconnect">Disconnect</string>
+  <string name="button_start">Start</string>
+  <string name="button_stop">Stop</string>
+  <string name="button_reset">Reset</string>
+  <string name="button_skip">Skip</string>
+  <string name="button_previous_page">Prev Page</string>
+  <string name="button_next_page">Next Page</string>
+  <string name="button_move_up">Move Up</string>
+  <string name="button_move_down">Move Down</string>
+  <string name="button_insert">Insert</string>
+  <string name="button_add">Add</string>
+  <string name="button_modify">Modify</string>
+  <string name="button_delete">Delete</string>
+  <string name="button_open_new">New</string>
+  <string name="button_open_file">Open</string>
+  <string name="button_open_exist">Open</string>
+  <string name="button_save">Save</string>
+  <string name="button_save_as">Save As</string>
+  <string name="button_prev_layer">Prev Layer</string>
+  <string name="button_next_layer">Next Layer</string>
+  <string name="button_pause">Pause</string>
+  <string name="button_resume">Resume</string>
+  <string name="button_give_up">Stop</string>
+  <string name="button_send">Send</string>
+  <string name="button_final_thickness">Final Thickness</string>
+  <string name="button_thickness">Thickness</string>
+  <string name="button_rate">Rate</string>
+  <string name="button_tooling">Tooling</string>
+  <string name="button_zratio">Z-Ratio</string>
+  <string name="button_life">Life</string>
+  <string name="button_density">Density</string>
+  <string name="button_frequency">Frequency</string>
+  <string name="button_egun_power_on">EGun Power On</string>
+  <string name="button_egun_power_off">EGun Power Off</string>
+  <string name="button_acc_on">ACC On</string>
+  <string name="button_fil_on">FIL On</string>
+  <string name="button_off">OFF</string>
+  <string name="button_sweep">Sweep</string>
+  <string name="button_crucible">Crucible</string>
+  <string name="button_zero_power">Zero Power</string>
+  <string name="button_set_power">Set Power</string>
+  <string name="button_set_program">Program</string>
+  <string name="button_gas1">Gas 1</string>
+  <string name="button_gas2">Gas 2</string>
+  <string name="button_gas3">Gas 3</string>
+  <string name="button_gas4">Gas 4</string>
+  <string name="button_beam_on">Beam On</string>
+  <string name="button_beam_off">Beam Off</string>
+  <string name="button_discharge_voltage">Discharge Volts</string>
+  <string name="button_discharge_current">Discharge Amps</string>
+  <string name="button_emission_current">Emission Amps</string>
+  <string name="button_increase_power">Increase Power</string>
+  <string name="button_decrease_power">Decrease Power</string>
+  <string name="button_increase_o2">Increase O2</string>
+  <string name="button_decrease_o2">Decrease O2</string>
+  <string name="button_boat_s1_on">Boat S1 On</string>
+  <string name="button_boat_s1_off">Boat S1 Off</string>
+  <string name="button_boat_s2_on">Boat S2 On</string>
+  <string name="button_boat_s2_off">Boat S2 Off</string>
+  <string name="button_boat_s3_on">Boat S3 On</string>
+  <string name="button_boat_s3_off">Boat S3 Off</string>
+  <string name="button_boat_s4_on">Boat S4 On</string>
+  <string name="button_boat_s4_off">Boat S4 Off</string>
+  <!-- Main Window -->
+  <string name="label_layer_no">Layer: </string>
+  <string name="label_layer_method">Method: </string>
+  <string name="label_layer_material">Material: </string>
+  <string name="label_crucible_position">Crucible: </string>
+  <string name="label_final_thickness">Final Thickness: </string>
+  <string name="label_pump_time">Pump Time: </string>
+  <string name="label_thickness">Thickness: </string>
+  <string name="label_rate">Rate: </string>
+  <string name="label_egun_power">Power: </string>
+  <string name="label_egun_time">Time: </string>
+  <string name="label_chamber_gas">O2 Flow: </string>
+  <string name="label_chamber_vacuum_set">Vacuum Set: </string>
+  <string name="label_chamber_vacuum">Vacuum: </string>
+  <string name="label_chamber_temp">Temperature: </string>
+  <string name="label_gas1">Ar Flow: </string>
+  <string name="label_gas2">O2 Flow: </string>
+  <string name="label_layer_deposit_time">Layer Time: </string>
+  <string name="label_total_deposit_time">Total Time: </string>
+  <string name="label_deposit_source">Source: </string>
+  <string name="label_sweep">Sweep: </string>
+  <string name="label_xtal_life">Xtal Life: </string>
+  <string name="label_xtal_position">Xtal Position: </string>
+  <string name="label_rate_set">Rate Set: </string>
+  <string name="label_power_set">Power Set: </string>
+  <string name="label_chamber_gas_set">O2 Set: </string>
+  <string name="label_current_thickness">Current Thickness: </string>
+  <string name="label_current_power">Current Power: </string>
+  <string name="label_current_rate">Current Rate: </string>
+  <string name="label_current_chamber_gas">Current Gas: </string>
+  <string name="label_layer_change_mode">Layer Change: </string>
+  <!-- Test Window -->
+  <!-- Check Pump Time -->
+  <string name="label_vacuum_set">Vacuum Set: </string>
+  <string name="label_current_vacuum">Current Vacuum: </string>
+  <string name="label_vacuum_wait">Vacuum Wait: </string>
+  <string name="label_pumptime_set">Pump Time Set: </string>
+  <string name="label_current_pumptime">Current Pump Time: </string>
+  <string name="label_pumptime_remain">Pump Time Remain: </string>
+  <string name="label_gas1_flow">Ar Flow: </string>
+  <string name="label_gas2_flow">O2 Flow: </string>
+  <string name="label_discharge_current">Discharge Current: </string>
+  <string name="label_discharge_voltage">Discharge Voltage: </string>
+  <string name="label_emission_current">Emission Current: </string>
+  <string name="label_adjust_time">Adjust Time: </string>
+  <string name="label_elapsed_time">Elapsed Time: </string>
+  <string name="label_count_down">Count Down: </string>
+  <string name="label_xtal_life_current">Xtal Life: </string>
+  <string name="label_xtal_life_min">Min: </string>
+  <string name="label_filename">File Name: </string>
+  <string name="label_total_data">Total: </string>
+  <string name="label_total_ratio">Total Ratio: </string>
+  <!--<string name="label_chamber_temp">Chamber Temperature: </string>-->
+  <string name="label_total_layers">Total Layers: </string>
+  <string name="label_ionsrc_delay">IonSrc Delay: </string>
+  <string name="label_start_layer">Start Layer</string>
+  <string name="label_zero_thickness">Zero Thickness</string>
+  <string name="label_remain_thickness">Remain Thickness</string>
+  <string name="label_material_count">Total: </string>
+  <string name="label_material_name">Material Name: </string>
+  <string name="label_command">Command</string>
+  <string name="label_value">Value</string>
+  <string name="label_soak_phase">Phase: </string>
+  <string name="label_soak_power">Power: </string>
+  <string name="label_soak_time">Time: </string>
+  <string name="label_vent_mode">Vent Mode: </string>
+  <string name="label_plc">PLC: </string>
+  <string name="label_xtal">Xtal: </string>
+  <string name="label_ionsrc">IonSrc: </string>
+  <string name="label_port_name">Port Name: </string>
+  <string name="label_baud_rate">Baud Rate: </string>
+  <!--<string name="label_egun_no">EGun No.</string>
+  <string name="label_ionsrc_no">IonSrc No.</string>-->
+  <string name="label_config_start_vacuum">Start Vacuum</string>
+  <string name="label_config_pumptime">Pump Time</string>
+  <string name="label_config_xtal_life">Xtal Life</string>
+  <string name="label_config_stable_time">Stable Time</string>
+  <string name="label_config_polycold_temp">Polycold Temperature</string>
+  <string name="label_config_rotate_speed">Rotate Speed</string>
+  <string name="label_config_ionsrc_shutter_delay">IonSrc Shutter Delay</string>
+  <string name="label_config_optical_monitor">Optical Monitor</string>
+  <string name="label_config_xtal_monitor">Xtal Monitor</string>
+  <string name="label_config_vent_mode">Vent Mode</string>
+  <string name="label_config_speed_check">Speed Check</string>
+  <string name="label_config_vacuum_unit">Vacuum Unit</string>
+  <string name="label_config_o2_increment">O2 Increment</string>
+  <string name="label_config_vacuum_increment">Vacuum Increment</string>
+  <string name="label_config_egun_increment">EGun Increment</string>
+  <string name="label_config_o2_factor">O2 Factor</string>
+  <string name="label_config_egun_low_factor">EGun Low Reflection Factor</string>
+  <string name="label_config_egun_high_factor">EGun High Reflection Factor</string>
+  <string name="label_config_boat_low_factor">Boat Low Reflection Factor</string>
+  <string name="label_config_boat_high_factor">Boat High Reflection Factor</string>
+  <string name="label_config_egun_high_max">EGun High Reflection Max</string>
+  <string name="label_config_egun_high_min">EGun High Reflection Max</string>
+  <string name="label_config_egun_low_max">EGun Low Reflection Max</string>
+  <string name="label_config_egun_low_min">EGun Low Reflection Min</string>
+  <string name="label_config_boat_high_max">Boat High Reflection Max</string>
+  <string name="label_config_boat_high_min">Boat High Reflection Min</string>
+  <string name="label_config_boat_low_max">Boat Low Reflection Max</string>
+  <string name="label_config_boat_low_min">Boat Low Reflection Min</string>
+  <string name="column_layer_no">Layer</string>
+  <string name="column_material">Material</string>
+  <string name="column_deposit_thick">Thickness</string>
+  <string name="column_tooling">Tooling</string>
+  <string name="column_layer_method">Method</string>
+  <string name="column_deposit_tolerance">Tolerance</string>
+  <string name="column_monitor_position">Monitor</string>
+  <string name="column_crucible_position">Crucible</string>
+  <string name="column_egun_no">EGun</string>
+  <string name="column_o2_method">Gas</string>
+  <string name="column_vacuum_set">Vacuum Set</string>
+  <string name="column_vacuum_wait">Vacuum Wait</string>
+  <string name="column_max_deposit_time">Max Time</string>
+  <string name="column_impact">Impact</string>
+  <string name="column_ionsrc_no">IonSrc</string>
+  <string name="column_gas1_flow">Gas1 Flow</string>
+  <string name="column_gas2_flow">Gas2 Flow</string>
+  <string name="column_discharge_current">Discharge Current</string>
+  <string name="column_discharge_voltage">Discharge Voltage</string>
+  <string name="column_emission_current">Emission Current</string>
+  <string name="column_adjust_time">Adjust Time</string>
+  <string name="column_master_gas_channel">Master Gas</string>
+  <string name="column_shutter_no">Shutter</string>
+  <string name="column_beam_off">Beam Off</string>
+  <string name="column_tr1">TR1</string>
+  <string name="column_ts1">TS1</string>
+  <string name="column_tr2">TR2</string>
+  <string name="column_ts2">TS2</string>
+  <string name="column_tr3">TR3</string>
+  <string name="column_ts3">TS3</string>
+  <string name="column_pw1">PW1</string>
+  <string name="column_pw2">PW2</string>
+  <string name="column_pw3">PW3</string>
+  <string name="column_sc1">SC1</string>
+  <string name="column_sc2">SC2</string>
+  <string name="column_sc3">SC3</string>
+  <string name="column_deposit_source">Deposit Source</string>
+  <string name="column_masker">Masker</string>
+  <string name="column_rate">Rate</string>
+  <string name="column_density">Density</string>
+  <string name="column_zfactor">ZFactor</string>
+  <string name="group_parameter1">Parameters 1</string>
+  <string name="group_parameter2">Parameters 2</string>
+  <string name="group_adjust_increment">Adjust Increment</string>
+  <string name="group_adjust_factor">Adjust Factor</string>
+  <string name="group_power_limit">Power Limit</string>
+  <string name="device_plc">PLC</string>
+  <string name="device_xtal">Xtal</string>
+  <string name="device_ionsrc">IonSrc</string>
+  <string name="xtal_state_close">Xtal: Close</string>
+  <string name="xtal_state_ready">Xtal: Ready</string>
+  <string name="xtal_state_idle">Xtal: Idle</string>
+  <string name="xtal_state_deposit">Xtal: Deposit</string>
+  <string name="plc_state_close">PLC: Close</string>
+  <string name="plc_state_ready">PLC: Ready</string>
+  <string name="plc_state_pumping">PLC: Pumping</string>
+  <string name="plc_state_idle">PLC: Idle</string>
+  <string name="plc_state_deposit">PLC: Deposit</string>
+  <string name="plc_state_venting">PLC: Venting</string>
+  <string name="ionsrc_state_close">IonSrc: Close</string>
+  <string name="ionsrc_state_ready">IonSrc: Ready</string>
+  <string name="ionsrc_state_beam_on">IonSrc: BeamOn</string>
+  <string name="process_state_initial">Initial State</string>
+  <string name="process_state_ready">Ready</string>
+  <string name="process_state_pre_deposit">Pre-Deposit</string>
+  <string name="process_state_deposit">Deposit</string>
+  <string name="process_state_post_deposit">Post-Deposit</string>
+  <string name="process_state_idle">Idle</string>
+  <string name="process_state_paused">Paused</string>
+  <string name="process_action_initial">Initial Action</string>
+  <string name="process_action_check_pumptime">Check Pump Time</string>
+  <string name="process_action_check_vacuum">Check Vacuum</string>
+  <string name="process_action_open_o2valve">Open O2 Valve</string>
+  <string name="process_action_egun_poweron">Power On EGun</string>
+  <string name="process_action_control_crucible">Control Crucible</string>
+  <string name="process_action_control_masker">Control Masker</string>
+  <string name="process_action_o2_presend">Send O2 Flow</string>
+  <string name="process_action_check_environment">Check Environment</string>
+  <string name="process_action_control_gas">Control Gas</string>
+  <string name="process_action_check_crucible">Check Crucible Position</string>
+  <string name="process_action_control_egun">Control Egun</string>
+  <string name="process_action_control_xtal">Control Xtal</string>
+  <string name="process_action_control_ionsrc">Control IonSrc</string>
+  <string name="process_action_open_shutter">Open Shutter</string>
+  <string name="process_action_in_deposit">In Deposit</string>
+  <string name="process_action_close_shutter">Close Shutter</string>
+  <string name="process_action_egun_zero">Zero EGun Power</string>
+  <string name="process_action_ionsrc_beam_off">IonSrc Beam Off</string>
+  <string name="process_action_o2_zero">Zero O2 Flow</string>
+  <string name="process_action_finish_layer">Finish Current Layer</string>
+  <string name="process_action_finish_all">Finish All Layer</string>
+  <string name="process_action_close_o2valve">Close O2 Valve</string>
+  <string name="process_action_close_ionsrc">Close IonSrc</string>
+  <string name="process_action_close_egun">Close EGun</string>
+  <string name="process_action_final">Final Action</string>
+  <string name="info_material_name_empty">Material name is empty.</string>
+  <string name="info_material_name_repeat">Material name already exists.</string>
+  <string name="info_save_data_success">Data saved.</string>
+  <string name="info_save_data_fail">Fail to save data.</string>
+  <string name="info_material_input_error">Wrong material name.</string>
+  <string name="info_layer_method_input_error">Wrong method name.</string>
+  <string name="log_process_file"></string>
+  <string name="log_start_time"></string>
+  <string name="log_start_vacuum"></string>
+  <string name="log_current_vacuum"></string>
+  <string name="log_pump_time"></string>
+  <string name="log_total_ratio"></string>
+  <string name="log_chamber_temp"></string>
+  <string name="log_layer_number"></string>
+  <string name="log_layer_method"></string>
+  <string name="log_tooling"></string>
+  <string name="log_thickness_tolerance"></string>
+  <string name="log_final_thickness"></string>
+  <string name="log_crucible_position"></string>
+  <string name="log_rotate_speed"></string>
+  <string name="log_xtal_life"></string>
+  <string name="log_polycold_temp"></string>
+  <string name="log_manual_change_layer"></string>
+  <string name="log_deposit_stopped"></string>
+  <string name="log_deposit_stopped_time"></string>
+  <string name="log_deposit_finished"></string>
+  <string name="log_deposit_total_time"></string>
+  <string name="error_exceed_max_deposit_time"></string>
+  <string name="error_egun_shutter_not_open"></string>
+  <string name="error_egun_shutter_not_closed"></string>
+  <string name="error_boat_shutter_not_open"></string>
+  <string name="error_boat_shutter_not_closed"></string>
+  <string name="error_crystal_fail"></string>
+  <string name="error_exceed_max_power"></string>
+  <string name="error_ionsrc_fail"></string>
+  <string name="error_deposit_rate_abnormal"></string>
+  <string name="error_rotate_speed_abnormal"></string>
+  <string name="error_polycold_temp_abnormal"></string>
+  <string name="error_chamber_temp_abnormal"></string>
+
+  
+  <string-array name="layer_method">
+    <item>SOAK</item>
+    <item>CLEAN</item>
+    <item>XTL</item>
+    <item>TIME</item>
+    <item>S1BOAT</item>
+    <item>S2BOAT</item>
+    <item>S3BOAT</item>
+    <item>S4BOAT</item>
+  </string-array>
+  <string-array name="gun_list">
+    <item>EGun</item>
+    <item>S1BOAT</item>
+    <item>S2BOAT</item>
+    <item>S3BOAT</item>
+    <item>S4BOAT</item>
+  </string-array>
+  <string-array name="vent_mode">
+    <item>Manual</item>
+    <item>Auto</item>
+  </string-array>
+  <string-array name="control_mode">
+    <item>Auto</item>
+    <item>Manual</item>
+  </string-array>
+  <string-array name="baud_rate">
+    <item>9600</item>
+    <item>19200</item>
+    <item>38400</item>
+    <item>115200</item>
+  </string-array>
+  <string-array name="log_column_list">
+    <item>Time</item>
+    <item>Power</item>
+    <item>Rate</item>
+    <item>Thick</item>
+    <item>Vacuum</item>
+    <item>Gas</item>
+    <item>Ar</item>
+    <item>O2</item>
+    <item>EmiCur</item>
+    <item>DisVol</item>
+    <item>DisCur</item>
+  </string-array>
+</resources>

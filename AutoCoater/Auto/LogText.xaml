@@ -1,0 +1,12 @@
+﻿<Window x:Class="Auto.LogText"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{StaticResource title_log_text}" Height="600" Width="900" Style="{StaticResource WindowStyle}"
+        WindowStartupLocation="CenterScreen">
+    
+    <FlowDocumentScrollViewer IsToolBarVisible="True">
+        <FlowDocument>
+            <Paragraph Name="LogParagraph" FontFamily="Consolas"></Paragraph>
+        </FlowDocument>
+    </FlowDocumentScrollViewer>
+</Window>

@@ -1,0 +1,58 @@
+﻿<Window x:Class="Auto.IonSrcDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{StaticResource title_ionsrc_config}" Height="420" Width="480" Style="{StaticResource FixedWindowStyle}"
+        WindowStartupLocation="CenterScreen"
+        Closing="Window_Closing"
+        Closed="Window_Closed">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.2*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        
+        <StackPanel Grid.Row="0" Grid.Column="1">
+            <Label Name="lblTargetValue" Content="SV" FontSize="18" />
+        </StackPanel>
+        <StackPanel Grid.Row="0" Grid.Column="2">
+            <Label Name="lblActualValue" Content="PV" FontSize="18" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" Grid.Column="0">
+            <Label Name="lblGas1" Content="{StaticResource label_gas1_flow}" FontSize="18" />
+            <Label Name="lblGas2" Content="{StaticResource label_gas2_flow}" FontSize="18" />
+            <Label Name="lblAnodeVoltage" Content="{StaticResource label_anode_voltage}" FontSize="18" />
+            <Label Name="lblAnodeCurrent" Content="{StaticResource label_anode_current}" FontSize="18" />
+            <Label Name="lblNeutralizerCurrent" Content="{StaticResource label_neutralizer_current}" FontSize="18" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" Grid.Column="1">
+            <Label Name="lblGas1Target" FontSize="18" Foreground="Red" />
+            <Label Name="lblGas2Target" FontSize="18" Foreground="Red" />
+            <Label Name="lblAnodeVoltageTarget" FontSize="18" Foreground="Red" />
+            <Label Name="lblAnodeCurrentTarget" FontSize="18" Foreground="Red" />
+            <Label Name="lblNeutralizerCurrentTarget" FontSize="18" Foreground="Red" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" Grid.Column="2">
+            <Label Name="lblGas1Actual" FontSize="18" Foreground="Blue" />
+            <Label Name="lblGas2Actual" FontSize="18" Foreground="Blue" />
+            <Label Name="lblAnodeVoltageActual" FontSize="18" Foreground="Blue" />
+            <Label Name="lblAnodeCurrentActual" FontSize="18" Foreground="Blue" />
+            <Label Name="lblNeutralizerCurrentActual" FontSize="18" Foreground="Blue" />
+        </StackPanel>
+        <Separator Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="3" Height="15" />
+        <StackPanel Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="3">
+            <Label Name="lblAdjustTime" Content="{StaticResource label_adjust_time}" FontSize="18" Foreground="Magenta" />
+            <Label Name="lblCountDown" Content="{StaticResource label_count_down}" FontSize="18" Foreground="Magenta" />
+        </StackPanel>
+        <Button Name="btnSkip" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="3" Content="{StaticResource button_skip}"
+                Click="btnSkip_Click" />
+    </Grid>
+</Window>

@@ -1,0 +1,50 @@
+﻿<Window x:Class="Auto.CheckPumpTime"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{StaticResource title_check_pump_time}" Height="450" Width="350" Style="{StaticResource FixedWindowStyle}"
+        WindowStartupLocation="CenterScreen"
+        Closing="Window_Closing"
+        Closed="Window_Closed">
+    
+    <Grid ShowGridLines="False" Name="MainGrid">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="3*" />
+            <RowDefinition Height="3*" />
+            <RowDefinition Height="0" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <GroupBox Grid.Row="0" Grid.Column="0" Header="{StaticResource label_group_vacuum}">
+            <StackPanel>
+                <Label Name="lblStartVacuum" Content="{StaticResource label_start_vacuum}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+                <Label Name="lblCurrentVacuum" Content="{StaticResource label_vacuum_pv}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+                <Label Name="lblVacuumWait" Content="{StaticResource label_vacuum_wait}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+            </StackPanel>
+        </GroupBox>
+        <GroupBox Grid.Row="1" Grid.Column="0" Header="{StaticResource label_group_pump_time}">
+            <StackPanel>
+                <Label Name="lblPumpTimeSet" Content="{StaticResource label_time_setpoint}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+                <Label Name="lblCurrentTime" Content="{StaticResource label_current_time}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+                <Label Name="lblRemainTime" Content="{StaticResource label_remain_time}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+            </StackPanel>
+        </GroupBox>
+        <!--<GroupBox Grid.Row="2" Grid.Column="0" Header="{StaticResource label_group_heater_temp}">
+            <StackPanel>
+                <Label Name="lblHeaterTempMax" Content="{StaticResource label_heater_temp_max}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+                <Label Name="lblHeaterTempCurrent" Content="{StaticResource label_heater_temp_current}"
+                       Style="{StaticResource GroupBoxLabelStyle}" />
+            </StackPanel>
+        </GroupBox>-->
+        <Button Name="btnSkip" Grid.Row="3" Grid.Column="0" Content="{StaticResource button_skip}"
+                Click="btnSkip_Click" />
+    </Grid>
+</Window>
